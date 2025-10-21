@@ -12,10 +12,10 @@ Le ton du jeu se veut humoristique, immersif et légèrement parodique, tout en 
 ***
 
 # Validations individuelles
-[Validation Étudiant 1 – Decrème ]("mettre lien page Etudiant")
-[Validation Étudiant 2 – Ly ]("mettre lien page Etudiant")
-[Validation Étudiant 3 – Troch ]("mettre lien page Etudiant")
-[Validation Étudiant 4 – Junion ]("mettre lien page Etudiant")
+* [Validation Étudiant 1 – Decrème ]("mettre lien page Etudiant")
+* [Validation Étudiant 2 – Ly ]("mettre lien page Etudiant")
+* [Validation Étudiant 3 – Troch ]("mettre lien page Etudiant")
+* [Validation Étudiant 4 – Junion ]("mettre lien page Etudiant")
 
 ***
 
