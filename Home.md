@@ -1,9 +1,9 @@
 # Infos
 ## Membres du groupe
-* Étudiant 1 — Decrème Matthieu
-* Étudiant 2 — Ly Grégory
-* Étudiant 3 — Troch Stefan
-* Étudiant 4 — Junion Benjamin
+* Étudiant 1 — Decrème Matthieu (Ekss)
+* Étudiant 2 — Ly Grégory (GraindeRiz)
+* Étudiant 3 — Troch Stefan (ERROR_504)
+* Étudiant 4 — Junion Benjamin (Boureym0)
 # Sujet du groupe
 Le projet Ephec Quest propose au joueur d’incarner un étudiant plongé dans une aventure textuelle à travers les bâtiments de la Haute École Ephec.
 Sa mission : partir à la rencontre des professeurs légendaires de la section IT, résoudre leurs énigmes et percer les secrets du campus.
