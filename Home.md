@@ -23,7 +23,7 @@ Le ton du jeu se veut humoristique, immersif et légèrement parodique, tout en 
 ## 1. Rédiger un cahier des charges fonctionnel
 ### 1.1 Cahier des Charges
 
-[Lien vers le cahier des charges]("mettre lien docs")
+[Lien vers le cahier des charges]("mettre lien page")
 
 Fournir le texte de la conversation réalisée avec le chatbot !
 → [Échange avec le bot]("mettre lien bot")
