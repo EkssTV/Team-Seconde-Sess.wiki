@@ -185,7 +185,7 @@ _Le but est de concentrer les efforts sur_ **_l'écriture, la jouabilité et l'e
   - Des **boutons interactifs** pour les actions principales (déplacements, interactions, dialogues),
   - Un **champ textuel facultatif** permettant au joueur de saisir librement des commandes ou de découvrir des Easter eggs cachés.
 - **Bibliothèques envisagées :**
-  - **Tkinter** ou **PySiSmpleGUI** pour l'interface graphique.
+  - **Tkinter** pour l'interface graphique.
   - **JSON** pour la gestion des données (sauvegardes, dialogues, quêtes, etc.).
   - **OS / pathlib** pour la gestion des fichiers et des sauvegardes locales.
 - **Compatibilité :**
