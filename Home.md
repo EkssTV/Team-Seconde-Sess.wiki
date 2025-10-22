@@ -81,11 +81,4 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 ### 5.1 Projet
 (++) Lister ce que vous avez réalisé ou non pour chacune des étapes d’un projet informatique :
 
-Analyse
-Planning
-Design
-Développement
-Testing
-Déploiement
-Maintenance
-Évaluation
+* [Project]( https://github.com/users/EkssTV/projects/2)
