@@ -20,8 +20,7 @@ Le ton du jeu se veut humoristique, immersif et légèrement parodique, tout en 
 ***
 
 # Projet
-## 1. Rédiger un cahier des charges fonctionnel
-### 1.1 Cahier des Charges
+## 1. Cahier des Charges
 
 [Lien vers le cahier des charges](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges)
 
@@ -30,55 +29,61 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 
 ***
 
-## 2. Concevoir et modéliser une solution sur base d’un cahier des charges
+## 2. Analyse et conception
 ### 2.1 Diagrammes de classes
-(++) Les diagrammes UML sont corrects et répondent au besoin.
 (mettre l'uml)
 
 ### 2.2 EPIC / User stories
-(+) L’application est découpée en EPIC et User Stories.
 (mettre les epic et les User Stories)
 
 ### 2.3 Application obtenue
-(+++) Le résultat répond au besoin (bonus : les dépasse, agréable à utiliser, joli).
 (mettre Application)
 ***
 
-## 3. Écrire une application Python en suivant les bonnes pratiques de programmation
-### 3.1 Bonnes pratiques
-(+) Respect des bonnes pratiques : choix des variables, style PEP8, structures de contrôle claires, mise en page…
+## 3. Ephec Quest
+### 3.1 Context
+(Contexte de l'histoire)
 
-### 3.2 IDE et Linter
-(+) Utilisation d’un IDE avec un linter adéquatement configuré.
+### 3.2 Map
+(mettre la map)
 
-### 3.3 MVP
-(+) Un MVP a été réalisé.
+### 3.3 Npc
+(Mettre les différents npc)
 
-### 3.4 Interface console
-(+++) Programme Python interactif avec interface en ligne de commande claire et documentée.
+### 3.4 Object
 
-### 3.5 Cohérence
-(+) Le code correspond aux diagrammes de classes.
+### 3.5 Sketch
 
-### 3.6 Interface GUI
-(+++) Programme Python interactif avec interface graphique claire et ergonomique.
+### 3.6 Image du jeu
 
-### 3.7 Fichiers
-(++) Manipulation de fichiers.
-
-### 3.8 Qualité
-(+++) Application de qualité : technique, stable, sans bug.
+### 3.7 Arborescence
+[Lien vers l'arborescence](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Tree-structure)
 
 ***
 
-## 4. Valider le code produit
-### 4.1 Testing
-(++) Tests réalisés, politique de tests et code coverage.
+## 4. Patch Note
+### 4.1 Beta
+(tjr rien ducoup)
 
 ***
 
-## 5. Comprendre et participer à l’organisation d’un projet informatique
-### 5.1 Projet
-(++) Lister ce que vous avez réalisé ou non pour chacune des étapes d’un projet informatique :
-
+## 5. Méthodologie
+### 5.1 Section projet 
 * [Project]( https://github.com/users/EkssTV/projects/2)
+### 5.1 Historique
+* Lundi 20 Octobre
+> Création du groupe et de l'idée
+* Mardi 21 Octobre
+> Mise en relation avec le Client et création du cahier des charges avec celui-ci 
+> Prise en main des outils de codage et de liaison de dépot/clone (Pycharm, Git,GitHub)
+> Début d'analyse algorithmique pour la création du jeu textuel
+> Début d'écriture scénaristique
+> Création du projet pour lister les tâches à effectuer (GitHub)
+* Mercredi 22 Octobre
+> Liaison du Github, git avec Pycharm pour toute l'équipe
+> Création de l'arborescence du projet
+> Prise en main de plusieurs outils GUI
+> Avancement de l'écriture scénaristique
+* Jeudi 23 Octobre
+> Mise a jour du wiki gitHub
+> ...
