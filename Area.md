@@ -195,4 +195,19 @@
 ### lr03
 - **LR03**  
   > NPC :  
-  > Déplacement possible : [Locaux
+  > Déplacement possible : [Locaux RDC](#locaux_rdc)
+
+### lr04
+- **LR04**  
+  > NPC :  
+  > Déplacement possible : [Locaux RDC](#locaux_rdc)
+
+### lr05
+- **LR05**  
+  > NPC :  
+  > Déplacement possible : [Locaux RDC](#locaux_rdc)
+
+### parking
+- **Parking**  
+  > NPC :  
+  > Déplacement possible : [Place de l'Ephec](#place_de_l_ephec)
