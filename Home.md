@@ -86,4 +86,5 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 > Avancement de l'écriture scénaristique
 * Jeudi 23 Octobre
 > Mise a jour du wiki gitHub
-> ...
+* Vendredi 24 Octobre
+> [Ajout de la liste des Lieux du jeu](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Area#ancienne_aile_2e_etage)
