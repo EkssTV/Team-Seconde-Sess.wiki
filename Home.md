@@ -88,3 +88,5 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 > Mise a jour du wiki gitHub
 * Vendredi 24 Octobre
 > [Ajout de la liste des Lieux du jeu](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Area)
+* Samedi 25 Octobre
+> Rédaction des points a l'odre de la prochaine réunion d'équipe 
