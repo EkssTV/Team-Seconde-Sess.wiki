@@ -25,7 +25,7 @@ Le ton du jeu se veut humoristique, immersif et légèrement parodique, tout en 
 [Lien vers le cahier des charges](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges)
 
 Fournir le texte de la conversation réalisée avec le chatbot !
-→ [Échange avec le bot](https://chatgpt.com/share/68f7a32c-a670-8003-8bdf-ed6cf05657a2)
+→ [Échange avec le bot](https://chatgpt.com/c/68ff3e2e-122c-8331-be62-4f5efe168f5f)
 
 ***
 
