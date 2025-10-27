@@ -49,7 +49,7 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 # Liste des zones
 
 ## Carte
-
+[Lien vers la carte](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Area)
 ### 3.3 Npc
 (Mettre les différents npc)
 
