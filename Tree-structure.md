@@ -9,7 +9,7 @@
 * ├── main.py                          # Point d'entrée du jeu
 * │
 * ├── README.md                        # Présentation du projet
-* ├── requirements.txt                 # Dépendances (PySimpleGUI / Tkinter, etc.)
+* ├── requirements.txt                 # Dépendances (Pygame.)
 * │
 * ├── data/                            # Données et ressources
 * │   ├── assets/                      # Ressources graphiques, sons, etc.
