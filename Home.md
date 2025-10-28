@@ -34,7 +34,7 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 (mettre l'uml)
 
 ### 2.2 EPIC / User stories
-(mettre les epic et les User Stories)
+[Lien vers la page spécifique](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Epic-et-User-Stories)
 
 ### 2.3 Application obtenue
 (mettre Application)
@@ -44,11 +44,7 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 ### 3.1 Context
 (Contexte de l'histoire)
 
-### 3.2 Map
-(mettre la map)
-# Liste des zones
-
-## Carte
+### 3.2 Carte
 [Lien vers la carte](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Area)
 ### 3.3 Npc
 (Mettre les différents npc)
@@ -93,5 +89,10 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 > [Ajout de la liste des Lieux du jeu](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Area)
 * Samedi 25 Octobre
 > Rédaction des points a l'ordre de la prochaine réunion d'équipe 
->> Etat des lieux de l'avancement + établissement d'un planning
->> Partage des différents ajouts de chacun 
+* Lundi 27 Octobre
+> Etat des lieux de l'avancement + établissement d'un planning 
+> Réunion
+> Partage des différents ajouts de chacun 
+* Mardi 28 Octobre
+> Réunion 
+> Epics et User Stories
