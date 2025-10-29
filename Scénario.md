@@ -23,3 +23,44 @@ Un grand écran d’informations trône face à toi. Un tableau d’affichage d�
 À ta droite, un couloir s’étire vers la _**nouvelle aile**_ — un espace moderne, tout en verre et en bois, où se trouvent les auditoires récemment inaugurés. 
  À ta gauche, l'_**ancienne aile**_ s’enfonce dans des couloirs plus étroits, empreints d’histoire et de souvenirs. 
  Et derrière toi, les portes vitrées ouvrent à nouveau sur la petite **place** et son agitation familière. 
+
+# Nouvelle aile de l’EPHEC 
+
+Tu pénètres dans la nouvelle aile de l’EPHEC. L’odeur de peinture fraîche flotte encore dans l’air, légère et entêtante, rappelant que ces murs n’ont pas longtemps connu le silence. Le soleil s’invite par les grandes fenêtres, dessinant des carrés de lumière sur le sol clair et poli. 
+
+Le couloir s’étend devant toi, long et lumineux. À chaque pas, le son de tes chaussures résonne doucement contre les murs neufs. Sur la droite, une petite salle vitrée attire ton attention : le secrétariat. À l’intérieur, quelques bureaux alignés et des piles de dossiers colorés. Les voix calmes des secrétaires se mêlent au bourdonnement discret des ordinateurs. 
+
+Un peu plus loin, des portes d’auditoires s’alignent le long du mur. Sur les plaques métalliques, on peut lire : 
+ LA01 et LA02 — deux vastes salles encore imprégnées du parfum du mobilier neuf, prêtes à accueillir les premiers cours. 
+
+Au bout du couloir, un escalier en béton brut s’élève, froid et robuste, menant vers le premier étage. La rampe métallique renvoie la lumière, presque aveuglante. 
+
+Tout le long du passage, des logettes en bois clair s’enchaînent, chacune équipée d’une petite table et d’une lampe. Quelques étudiants y travaillent déjà, penchés sur leurs écrans, plongés dans leurs notes. L’ambiance y est studieuse, presque apaisante. 
+
+ 
+
+# Secrétariat de l’EPHEC 
+
+Derrière la porte vitrée, une chaleur douce t’enveloppe aussitôt. L’air sent le café et le papier neuf. La pièce, baignée d’une lumière calme, abrite cinq ou six bureaux soigneusement alignés, chacun encombré de dossiers épais, d’écrans d’ordinateur et de tasses à moitié vides. Le bourdonnement léger des imprimantes et le cliquetis des claviers rythment l’endroit d’une cadence presque rassurante. 
+
+Quelques personnes s’affairent derrière leurs écrans, échangeant des sourires ou des regards concentrés. L’une d’elles lève la tête, t’aperçoit et s’avance vers toi avec un visage accueillant. 
+
+— « Bienvenue, nouvel étudiant ! Comment se passe ta première journée ? » 
+
+Sa voix est posée, bienveillante, teintée d’un léger accent local. Elle attrape un dossier sur le bureau voisin, le feuillette rapidement, puis ajoute : 
+
+— « Pour finaliser ton inscription, j’aurais besoin de ton nom. » 
+
+Input (“Introduisez le nom”) - attendre 
+
+Après quelques instants à taper sur son clavier, elle esquisse un sourire satisfait. Elle ouvre un tiroir, en sort une petite carte plastifiée et te la tend. 
+
+— « Voici ta carte d’étudiant. Garde-la précieusement, elle te sera très utile ici. » 
+
+Elle marque une courte pause, te regarde avec un air complice : 
+
+— « Avant de rejoindre officiellement les rangs de l’EPHEC, tu devras aller voir le professeur dans l’auditoire LA01. Il te posera quelques questions, rien de bien méchant. » 
+
+Un signe de la tête t’indique la sortie vitrée, derrière toi. 
+
+— « Retourne dans la _**nouvelle aile**_, et tu trouveras facilement la salle LA01. » 
