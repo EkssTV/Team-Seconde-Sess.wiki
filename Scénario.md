@@ -30,7 +30,7 @@ Tu pénètres dans le rez-de-chaussée de la nouvelle aile de l’EPHEC. L’ode
 Le couloir s’étend devant toi, long et lumineux. À chaque pas, le son de tes chaussures résonne doucement contre les murs neufs. Sur la droite, une petite salle vitrée attire ton attention : le _**secrétariat**_. À l’intérieur, quelques bureaux alignés et des piles de dossiers colorés. Les voix calmes des secrétaires se mêlent au bourdonnement discret des ordinateurs. 
 
 Un peu plus loin, des portes d’auditoires s’alignent le long du mur. Sur les plaques métalliques, on peut lire : 
-_** LA01**_ et _**LA02**_ — deux vastes salles encore imprégnées du parfum du mobilier neuf, prêtes à accueillir les premiers cours. 
+ _** LA01**_ et _**LA02**_ — deux vastes salles encore imprégnées du parfum du mobilier neuf, prêtes à accueillir les premiers cours. 
 
 Sur ta gauche, un l'_**escalier secondaire**_ en béton brut s’élève, froid et robuste, menant vers le premier étage de la nouvelle aile. La rampe métallique renvoie la lumière, presque aveuglante. 
 
