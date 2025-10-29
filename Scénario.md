@@ -24,18 +24,17 @@ Un grand écran d’informations trône face à toi. Un tableau d’affichage d�
  À ta gauche, l'_**ancienne aile**_ s’enfonce dans des couloirs plus étroits, empreints d’histoire et de souvenirs. 
  Et derrière toi, les portes vitrées ouvrent à nouveau sur la petite **place** et son agitation familière. 
 
-# Nouvelle aile de l’EPHEC 
+# Nouvelle aile de l’EPHEC
+Tu pénètres dans le rez-de-chaussée de la nouvelle aile de l’EPHEC. L’odeur de peinture fraîche flotte encore dans l’air, légère et entêtante, rappelant que ces murs n’ont pas longtemps connu le silence. Le soleil s’invite par les grandes fenêtres, dessinant des carrés de lumière sur le sol clair et poli. 
 
-Tu pénètres dans la nouvelle aile de l’EPHEC. L’odeur de peinture fraîche flotte encore dans l’air, légère et entêtante, rappelant que ces murs n’ont pas longtemps connu le silence. Le soleil s’invite par les grandes fenêtres, dessinant des carrés de lumière sur le sol clair et poli. 
-
-Le couloir s’étend devant toi, long et lumineux. À chaque pas, le son de tes chaussures résonne doucement contre les murs neufs. Sur la droite, une petite salle vitrée attire ton attention : le secrétariat. À l’intérieur, quelques bureaux alignés et des piles de dossiers colorés. Les voix calmes des secrétaires se mêlent au bourdonnement discret des ordinateurs. 
+Le couloir s’étend devant toi, long et lumineux. À chaque pas, le son de tes chaussures résonne doucement contre les murs neufs. Sur la droite, une petite salle vitrée attire ton attention : le _**secrétariat**_. À l’intérieur, quelques bureaux alignés et des piles de dossiers colorés. Les voix calmes des secrétaires se mêlent au bourdonnement discret des ordinateurs. 
 
 Un peu plus loin, des portes d’auditoires s’alignent le long du mur. Sur les plaques métalliques, on peut lire : 
- LA01 et LA02 — deux vastes salles encore imprégnées du parfum du mobilier neuf, prêtes à accueillir les premiers cours. 
+_** LA01**_ et _**LA02**_ — deux vastes salles encore imprégnées du parfum du mobilier neuf, prêtes à accueillir les premiers cours. 
 
-Au bout du couloir, un escalier en béton brut s’élève, froid et robuste, menant vers le premier étage. La rampe métallique renvoie la lumière, presque aveuglante. 
+Sur ta gauche, un l'_**escalier secondaire**_ en béton brut s’élève, froid et robuste, menant vers le premier étage de la nouvelle aile. La rampe métallique renvoie la lumière, presque aveuglante. 
 
-Tout le long du passage, des logettes en bois clair s’enchaînent, chacune équipée d’une petite table et d’une lampe. Quelques étudiants y travaillent déjà, penchés sur leurs écrans, plongés dans leurs notes. L’ambiance y est studieuse, presque apaisante. 
+Tout le long du passage, des _**logettes en bois**_ clair s’enchaînent, chacune équipée d’une petite table et d’une lampe. Quelques étudiants y travaillent déjà, penchés sur leurs écrans, plongés dans leurs notes. L’ambiance y est studieuse, presque apaisante. 
 
  
 
