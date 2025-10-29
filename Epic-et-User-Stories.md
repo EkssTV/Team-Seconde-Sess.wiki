@@ -1,6 +1,6 @@
 
 ## 1. Système de déplacement
-- [X] En tant que joueur je veux pouvoir me déplacer entre les pièces disponibles dans une liste afin de découvrir la carte
+- [ ] En tant que joueur je veux pouvoir me déplacer entre les pièces disponibles dans une liste afin de découvrir la carte
 - [ ] En tant que joueur je veux lire une description simple afin de m’immerger dans le jeu
 - [ ] En tant que joueur je veux pouvoir demander une description plus complète afin de comprendre davantage mon environnement
 
