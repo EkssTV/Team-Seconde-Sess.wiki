@@ -9,7 +9,7 @@ Une voix résonne dans ton esprit, à la fois familière et enthousiaste :
 
 “Bien le bonjour à toi, nouvel étudiant ! Prêt à commencer ta nouvelle vie à l’EPHEC ? Cette petite place devient vite un point de ralliement. Pendant les pauses, elle grouille de vie, de rires et de conversations animées. On y échange des histoires, des projets, des rêves… Peut-être même que tu t’y feras de nouveaux amis. N’hésite pas à t’y rendre régulièrement ;)” 
 
-Face à toi, les grandes portes vitrées de l’école scintillent sous le soleil. Leur transparence laisse deviner un vaste **hall** d’entrée, où des silhouettes vont et viennent. 
+Face à toi, les grandes portes vitrées de l’école scintillent sous le soleil. Leur transparence laisse deviner un vaste _**hall**_ d’entrée, où des silhouettes vont et viennent. 
 
  
 
@@ -20,6 +20,6 @@ Face à toi, les grandes portes vitrées de l’école scintillent sous le solei
 
 Un grand écran d’informations trône face à toi. Un tableau d’affichage déborde d’annonces colorées, de clubs, de soirées et de propositions de covoiturage. Tu peux observer toutes ces informations 
 
-À ta droite, un couloir s’étire vers la **nouvelle aile** — un espace moderne, tout en verre et en bois, où se trouvent les auditoires récemment inaugurés. 
- À ta gauche, l’**ancienne aile** s’enfonce dans des couloirs plus étroits, empreints d’histoire et de souvenirs. 
+À ta droite, un couloir s’étire vers la _**nouvelle aile**_ — un espace moderne, tout en verre et en bois, où se trouvent les auditoires récemment inaugurés. 
+ À ta gauche, l'_**ancienne aile**_ s’enfonce dans des couloirs plus étroits, empreints d’histoire et de souvenirs. 
  Et derrière toi, les portes vitrées ouvrent à nouveau sur la petite **place** et son agitation familière. 
