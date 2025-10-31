@@ -96,3 +96,10 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 * Mardi 28 Octobre
 > Réunion 
 > Epics et User Stories
+* Mercredi 29 Octobre
+> avancement MVP (créeation de la logique GUI GAME ...)
+* Jeudi 30 Octobre
+> Schéma de logique
+* Vendredi 31 Octobre
+> Restructuration 
+
