@@ -12,6 +12,16 @@ Une voix résonne dans ton esprit, à la fois familière et enthousiaste :
 Face à toi, les grandes portes vitrées de l’école scintillent sous le soleil. Leur transparence laisse deviner un vaste _**hall**_ d’entrée, où des silhouettes vont et viennent. 
 
  
+# Place de l'EPHEC (si carte d'étudiant)
+
+Le soleil caresse doucement la petite place pavée qui s’étend devant le bâtiment moderne de l’EPHEC. Des groupes d’étudiants discutent à voix basse, certains riant aux éclats, d’autres pressés de rejoindre un cours. Le parfum du café qui s’échappe du distributeur voisin se mêle à l’air frais de Louvain-la-Neuve. 
+
+Un grand panneau d’accueil, planté non loin de l’entrée, affiche en lettres blanches : 
+ “Bienvenue à l’EPHEC – L’aventure commence ici !”
+
+Les portes vitrées laissent filtrer un rai de lumière à travers lequel les silhouettes passent et disparaissent dans le _**hall**_ d'entrée.
+Un peu plus loin, au fond de la place, l’accès vers le _**parking**_ s’ouvre dans la pénombre des arbres, où l’ombre fraîche contraste avec l’éclat du soleil sur les pavés.
+Entre ces espaces, les chemins s’entrecroisent, invitant à choisir une direction — vers le mouvement, vers la découverte, ou vers le calme.
 
 # Hall d’entrée de l’EPHEC 
 
