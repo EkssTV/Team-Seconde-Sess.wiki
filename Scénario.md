@@ -48,7 +48,7 @@ Tout le long du passage, des _**logettes en bois**_ clair s’enchaînent, chacu
 
  
 
-# Secrétariat de l’EPHEC 
+# Secrétariat de l’EPHEC (si pas de carte d'étudiant)
 
 Derrière la porte vitrée, une chaleur douce t’enveloppe aussitôt. L’air sent le café et le papier neuf. La pièce, baignée d’une lumière calme, abrite cinq ou six bureaux soigneusement alignés, chacun encombré de dossiers épais, d’écrans d’ordinateur et de tasses à moitié vides. Le bourdonnement léger des imprimantes et le cliquetis des claviers rythment l’endroit d’une cadence presque rassurante. 
 
