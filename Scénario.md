@@ -73,3 +73,15 @@ Elle marque une courte pause, te regarde avec un air complice :
 Un signe de la tête t’indique la sortie vitrée, derrière toi. 
 
 — « Retourne dans la _**nouvelle aile**_, et tu trouveras facilement la salle LA01. » 
+
+
+Parking
+
+Le pavé de la[ Place de l’Ephec ](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Sc%C3%A9nario/_edit#place_de_l_ephec)
+ s’efface progressivement sous les pneus et les pas, laissant place à l’asphalte légèrement craquelé du parking. Sous les arbres, quelques voitures reposent, alignées dans un calme presque solennel. Le bruissement des feuilles se mêle au son lointain des moteurs sur la nationale, comme un murmure constant qui borde l’endroit.
+
+L’air y est plus frais, empreint d’odeurs de métal chaud et de terre humide.
+À l’écart, une voiture attire l’attention. Les vitres sont embuées, les portières closes. À travers la buée, une silhouette : un étudiant, les épaules secouées par de discrets sanglots. Le contraste entre le silence ambiant et cette présence troublante crée une tension presque palpable.
+
+Un chemin pavé remonte vers la[ Place de l’Ephec ](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Sc%C3%A9nario/_edit#place_de_l_ephec)
+, où la lumière du jour et le murmure des étudiants ramènent la vie et le mouvement.
