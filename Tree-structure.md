@@ -1,37 +1,44 @@
 # Image
-<img width="1612" height="262" alt="Diagramme sans nom drawio (2)" src="https://github.com/user-attachments/assets/5be0cd96-abd5-45fb-bc63-7b6bef0c288c" />
-
 ***
-
 # markdown
-* Ephec_Quest/
-* │
-* ├── main.py                          # Point d'entrée du jeu
-* │
-* ├── README.md                        # Présentation du projet
-* ├── requirements.txt                 # Dépendances (Pygame.)
-* │
-* ├── data/                            # Données et ressources
-* │   ├── assets/                      # Ressources graphiques, sons, etc.
-* │   │   ├── images/
-* │   │   ├── sounds/
-* │   │   └── fonts/
-* │   │
-* │   ├── saves/                       # Sauvegardes des joueurs
-* │       ├── Ekss/
-* │       └── default/
-* │
-* ├── game/                            # Logique interne du jeu
-* │   ├── world/                       # Monde, niveaux, cartes, environnement
-* │   │
-* │   ├── player/                      # Joueur et inventaire
-* │   ├── npc/                         # PNJ et comportements
-* │   │
-* │   ├── objects/                     # Objets et éléments interactifs
-* │   │
-* │   └── Quizz/                      #  système de quizz
-* ├── ui/                              # Interface graphique
-* ├── utils/                           # Fonctions globales et constantes
-* └── tests/                           # Tests unitaires
-
+* Ephec-quest/
+├─ main.py
+├─ saves/
+│  └─ (fichiers .json de sauvegarde créés dynamiquement)
+├─ game/
+│  ├─ __init__.py
+│  ├─ player/
+│  │  ├─ __init__.py
+│  │  └─ player_class.py
+│  ├─ gui/
+│  │  ├─ __init__.py
+│  │  └─ gui_class.py
+│  ├─ area/
+│  │  ├─ __init__.py
+│  │  ├─ area_class.py
+│  │  ├─ area_scripting.py
+│  │  └─ area_data.csv
+│  ├─ npc/
+│  │  ├─ __init__.py
+│  │  ├─ npc_class.py
+│  │  └─ npc_scripting.py
+│  │  └─ npc_data.csv
+│  ├─ object/
+│  │  ├─ __init__.py
+│  │  └─ object_class.py
+│  │  └─ object_scripting.py
+│  │  └─ object_data.csv
+│  ├─ question/
+│  │  ├─ __init__.py
+│  │  ├─ question_class.py
+│  │  └─ question_scripting.py7
+│  │  └─ question_data.csv
+│  └─ scripts/
+│     ├─ __init__.py
+│     ├─ script_manager.py
+│     ├─ loading_saves.py
+│     ├─ saved_player.py
+│     ├─ command_script_magnager.py
+│     └─ (autres scripts fonctionnels si présents)
+└─ README.md (optionnel)
 ***
