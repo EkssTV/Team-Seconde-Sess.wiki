@@ -31,7 +31,7 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 
 ## 2. Analyse et conception
 ### 2.1 Diagrammes de classes
-- [UML fait avec PlantUML] (https://github.com/EkssTV/Team-Seconde-Sess/wiki/UML)
+- [UML fait avec PlantUML](https://github.com/EkssTV/Team-Seconde-Sess/wiki/UML)
 
 ### 2.2 EPIC / User stories
 [Lien vers la page spécifique](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Epic-et-User-Stories)
