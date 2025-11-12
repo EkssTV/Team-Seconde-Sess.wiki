@@ -56,7 +56,7 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 ### 3.6 Image du jeu
 
 ### 3.7 Arborescence
-[Lien vers l'arborescence](https://github.com/EkssTV/Team-Seconde-Sess/TREE.md)
+[Lien vers l'arborescence](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/TREE.md)
 
 ***
 
