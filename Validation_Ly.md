@@ -27,15 +27,21 @@ Les avez-vous relues, complétées et corrigées ?
 Principes orienté-objet : définir, instancier et utiliser.
 → Ajouter le lien GitHub correspondant.
 
-[Création class area](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
+[Définition de la class area](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
+[Instanciation des objets](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
+
 
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 → Ajouter le lien GitHub correspondant.
 
+[Définition de la class area --> utilisation de property](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
+
 ### 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 → Ajouter le lien GitHub correspondant.
+
+[Instanciation des objets --> Utilisation de dictionnaires,listes](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
