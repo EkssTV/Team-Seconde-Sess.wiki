@@ -102,4 +102,6 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 > Schéma de logique
 * Vendredi 31 Octobre
 > Restructuration 
+* Lundi 10 - Mercredi 12 Novembre
+> Update totale, GUI 4.0 done, Patch note, Save and load, Home screen
 
