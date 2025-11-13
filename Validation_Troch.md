@@ -24,9 +24,13 @@ Les avez-vous relues, complétées et corrigées ?
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
-Principes orienté-objet : définir, instancier et utiliser.
-[création Class Question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
 
+[création Class Question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
+[Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
+[Questions_CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_data.csv)
+[création class NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_class.py)
+[scripting_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
+[NPC_CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_data.csv)
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 → Ajouter le lien GitHub correspondant.
