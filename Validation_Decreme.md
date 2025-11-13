@@ -26,27 +26,32 @@ Les avez-vous relues, complétées et corrigées ?
 ### 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
 → Ajouter le lien GitHub correspondant.
-
+#### Code écrit :
+*[Gui](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/gui/gui_class.py)
+*[Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
+*[Command_handler](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
+*[Saves_Loading](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/loading_saves.py)
+*[List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
-→ Ajouter le lien GitHub correspondant.
+→ [Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
 
 ### 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
-→ Ajouter le lien GitHub correspondant.
+→ [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
-→ Ajouter le lien GitHub correspondant.
+→ [Saves_Loading](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/loading_saves.py)
 
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
 
-* expressions régulières
+* expressions régulières 
 * filtres et maps
-* fonctions lambda
+* fonctions lambda => [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
 * générateurs (hors property)
-* décorateurs
+* décorateurs => [Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
 → Ajouter trois liens GitHub correspondant.
 
 ***
@@ -80,16 +85,16 @@ Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 * Concepts avancés bien utilisés
 * Réalisation particulièrement intéressante → ajouter lien GitHub
 * Explications claires et structurées
-* Description sous forme de User Story
+* Description sous forme de User Story 
 Exemples supplémentaires possibles :
 * Application communiquant via des sockets
 * Application exploitant une base de données
 * Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
 * Programmation concurrente
 * Packaging complet d’une application (exécutable autonome)
-* Mise en place d’un système de logs adéquat
-* Workflow collaboratif Git (branches parallèles)
+* Mise en place d’un système de logs adéquat (historique fin de home
+* Workflow collaboratif Git (branches parallèles) oui 3 branches (copy, alpha,...)
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
-* Script automatisant des tâches système
+* Script automatisant des tâches système => [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
 * ...
