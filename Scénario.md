@@ -2,7 +2,7 @@
 
 ---
 
-## Place de l’EPHEC  
+## place_de_l_ephec 
 
 Le soleil caresse doucement la petite place pavée qui s’étend devant le bâtiment moderne de l’EPHEC. Des groupes d’étudiants discutent à voix basse, certains riant aux éclats, d’autres pressés de rejoindre un cours. Le parfum du café qui s’échappe du distributeur voisin se mêle à l’air frais de Louvain-la-Neuve.  
 
@@ -27,7 +27,7 @@ Un chemin pavé remonte vers la [_**Place de l’Ephec**_](#place_de_l_ephec), o
 
 ---
 
-## Hall d’entrée  
+## hall_d_entree
 
 Le hall d’entrée s’ouvre devant toi, vaste et baigné de lumière naturelle. Les murs clairs reflètent la clarté du jour, et le sol carrelé résonne doucement sous les pas.  
 
@@ -38,7 +38,7 @@ Derrière, les portes vitrées ouvrent sur la [_**Place de l’EPHEC**_](#place_
 
 ---
 
-## Ancienne aile RDC  
+## ancienne_aile_rdc
 
 Les couloirs de l’[_**Ancienne aile**_](#ancienne_aile_rdc) s’ouvrent sur un espace vaste, baigné d’une lumière douce filtrée par les hautes fenêtres.  
 Le plafond, étonnamment élevé, résonne au moindre bruit de pas.  
@@ -52,7 +52,7 @@ Derrière une cloison vitrée, le [_**Learning Lab**_](#learning_lab) attire le 
 
 ---
 
-## Nouvelle aile RDC  
+## nouvelle_aile_rdc
 
 Tu pénètres dans le rez-de-chaussée de la nouvelle aile de l’EPHEC. L’odeur de peinture fraîche flotte encore dans l’air, légère et entêtante. Le soleil s’invite par les grandes fenêtres, dessinant des carrés de lumière sur le sol clair et poli.  
 
@@ -63,7 +63,7 @@ Sur la gauche, un [_**Escalier secondaire**_](#escalier_secondaire) en béton s�
 
 ---
 
-## Cafétéria  
+## cafetaria
 
 Derrière une large baie vitrée, la cafétéria grouille de vie dès les premières heures du matin.  
 Le bruit des tasses, les éclats de voix et les odeurs de café chaud emplissent la pièce.  
@@ -74,7 +74,7 @@ La lumière naturelle inonde la salle, contrastant avec l’ombre du couloir de 
 
 ---
 
-## Zone distributeur  
+## zone_distributeur  
 
 Juste devant les marches de l’[_**Escalier principal**_](#escalier_principal), trois distributeurs alignés clignotent doucement.  
 Le bip régulier de leurs touches résonne dans le couloir.  
@@ -83,7 +83,7 @@ L’odeur du sucre et du café instantané flotte discrètement dans l’air.
 
 ---
 
-## Toilettes  
+## toilettes  
 
 Une simple porte blanche mène aux toilettes.  
 L’écho des pas sur le carrelage, le bruit intermittent de l’eau et l’odeur caractéristique des produits d’entretien en font un lieu sans surprise ni mystère.  
@@ -91,7 +91,7 @@ Elles se trouvent à proximité directe de l’[_**Ancienne aile RDC**_](#ancien
 
 ---
 
-## Locaux RDC  
+## locaux_rdc  
 
 Un alignement de salles de classe s’étend dans un couloir au sol clair.  
 Chaque pièce est équipée d’un rétroprojecteur suspendu, d’un tableau vert à craies et de trois rangées de bancs de trois places.  
@@ -100,7 +100,7 @@ Les bruits d’écriture, les pages qu’on tourne et le cliquetis des stylos fo
 
 ---
 
-## Secrétariat  
+## secretariat  
 
 Derrière la porte vitrée, une chaleur douce t’enveloppe aussitôt. L’air sent le café et le papier neuf.  
 La pièce abrite plusieurs bureaux alignés, encombrés de dossiers et d’ordinateurs.  
@@ -111,7 +111,7 @@ Une fois la paperasse réglée, on ressort vers la [_**Nouvelle aile RDC**_](#no
 
 ---
 
-## Learning Lab  
+## learning_lab  
 
 Grand espace calme, le Learning Lab respire la concentration.  
 Des gradins en bois permettent de s’installer pour travailler seul, tandis que des tables rondes accueillent les petits groupes en pleine discussion.  
@@ -120,7 +120,7 @@ L’atmosphère y est studieuse, apaisante, rythmée par le son feutré des clav
 
 ---
 
-## Creative Lab  
+## creative_lab  
 
 Petite salle souvent vide, fermée sauf à la demande d’un professeur.  
 À l’intérieur, quelques tables et chaises colorées apportent une touche vivante.  
@@ -129,7 +129,7 @@ L’endroit sent le calme et l’inspiration en sommeil.
 
 ---
 
-## Labos  
+## labos  
 
 Un court couloir s’ouvre sur une série de petites salles étroites.  
 Deux bancs longent les murs, et des armoires pleines de composants électroniques occupent l’espace.  
@@ -138,7 +138,7 @@ C’est ici que les projets techniques prennent forme, souvent dans un silence c
 
 ---
 
-## Escalier principal  
+## escalier_principal  
 
 Vingt marches réparties en deux volées mènent aux étages supérieurs.  
 Les conversations montent et descendent, résonnant dans l’espace ouvert sur le [_**Hall d’entrée**_](#hall_d_entree).  
@@ -146,7 +146,7 @@ Les marches en pierre, polies par les années, racontent à elles seules le pass
 
 ---
 
-## Escalier secondaire  
+## escalier_secondaire  
 
 Un escalier de béton brut, raide et froid.  
 Les pas y résonnent fortement, créant un écho métallique.  
@@ -154,7 +154,7 @@ Il relie le [_**Rez-de-chaussée de la Nouvelle aile**_](#nouvelle_aile_rdc) au 
 
 ---
 
-## Ancienne aile – 1er étage  
+## ancienne_aile_1er_etage 
 
 Un long couloir aux murs blancs et aux portes jaunes mène à une série de salles de cours.  
 La lumière artificielle domine, légèrement tamisée.  
@@ -162,7 +162,7 @@ Le silence règne, ponctué parfois du grincement d’une porte ou d’un éclat
 
 ---
 
-## Ancienne aile – 2e étage  
+## nouvelle_aile_2e_etage
 
 Un étage similaire au premier : couloir clair, portes jaunes, murs blancs.  
 Les cours y sont plus rares, l’ambiance plus paisible.  
@@ -170,7 +170,7 @@ La vue depuis les fenêtres donne sur les toits de l’[_**EPHEC**_](#place_de_l
 
 ---
 
-## Nouvelle aile – 1er étage  
+## nouvelle_aile_1er_etage
 
 Un large couloir au sol en béton et aux murs blancs s’étire dans un silence presque clinique.  
 L’ambiance y est froide, rationnelle, accentuée par les néons blancs.  
@@ -178,7 +178,7 @@ Des salles modernes s’alignent tout du long, et la lumière naturelle filtre �
 
 ---
 
-## Salle des profs  
+## salle_des_profs 
 
 Un espace calme où règnent l’odeur du café et le murmure des conversations.  
 Des bureaux équipés d’ordinateurs occupent la pièce, accompagnés d’un canapé usé par le temps.  
@@ -186,7 +186,7 @@ C’est ici que les professeurs préparent leurs cours ou discutent entre collè
 
 ---
 
-## Zone eau  
+## zone_eau  
 
 Petite mezzanine surplombant le [_**Hall d’entrée**_](#hall_d_entree).  
 Une simple fontaine à eau y est installée, souvent entourée d’étudiants en pause.  
@@ -194,7 +194,7 @@ L’écho du hall résonne doucement depuis en bas.
 
 ---
 
-## Logette bois  
+## logette_bois  
 
 Sept ou huit petites alcôves en bois clair s’alignent le long du couloir de la [_**Nouvelle aile RDC**_](#nouvelle_aile_rdc).  
 Chaque logette accueille quatre personnes autour d’une table, offrant un espace idéal pour travailler ou discuter en petit groupe.  
