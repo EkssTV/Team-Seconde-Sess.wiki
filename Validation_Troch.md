@@ -25,7 +25,7 @@ Les avez-vous relues, complétées et corrigées ?
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
-→ Ajouter le lien GitHub correspondant.
+[création Class Question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
 
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
