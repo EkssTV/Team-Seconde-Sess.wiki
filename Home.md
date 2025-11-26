@@ -104,4 +104,8 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 > Restructuration 
 * Lundi 10 - Mercredi 12 Novembre
 > Update totale, GUI 4.0 done, Patch note, Save and load, Home screen
+* Mardi 25 Novembre
+> Ajout du déplacement et des commandes de base
+* Mercredi 26
+> Update des csv, interaction avec les npc et le systeme d'object introduit
 
