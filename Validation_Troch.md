@@ -25,19 +25,21 @@ Les avez-vous relues, complétées et corrigées ?
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
 
-[création Class Question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
-[Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
-[Questions_CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_data.csv)
-[création class NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_class.py)
-[scripting_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
-[NPC_CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_data.csv)
+→ [création Class Question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
+→ [Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
+→ [Questions_CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_data.csv)
+→ [création class NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_class.py)
+→ [scripting_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
+→ [NPC_CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_data.csv)
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 → Ajouter le lien GitHub correspondant.
 
 ### 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
-→ Ajouter le lien GitHub correspondant.
+→ [scripting_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
+→ [Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
+
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
@@ -48,7 +50,7 @@ Utilisation d’au moins trois fonctionnalités parmi :
 
 * expressions régulières
 * filtres et maps
-* fonctions lambda
+* fonctions lambda → [Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
 * générateurs (hors property)
 * décorateurs
 → Ajouter trois liens GitHub correspondant.
