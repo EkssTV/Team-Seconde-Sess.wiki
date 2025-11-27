@@ -58,7 +58,8 @@ Utilisation d’au moins trois fonctionnalités parmi :
 
 * expressions régulières
 * filtres et maps
-* fonctions lambda
+* [fonctions lambda](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
+
 * générateurs (hors property)
 * décorateurs
 → Ajouter trois liens GitHub correspondant.
