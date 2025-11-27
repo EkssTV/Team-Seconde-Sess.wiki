@@ -8,62 +8,43 @@
 
 _**Soit un ampèremètre avec les calibres 5 mA, 10 mA, 0,1 A, 1 A et 5 A. Si je n'ai aucune idée de l'ordre de grandeur du courant qui circule dans le circuit, il vaut mieux commencer par tester le calibre le plus grand.**_
 
-a) Vrai
+1) Vrai
 
-b) Faux
+2) Faux
 
-Réponse correcte : b
+Réponse correcte : 2
 
 ### Question 2
 
 _**Defini moi La loi d'Ohm**_
 
-a) Donne la relation entre la différence de potentiel aux bornes d'une résistance et le courant la traversant. La différence de potentiel est proportionnelle au courant.
+1) Donne la relation entre la différence de potentiel aux bornes d'une résistance et le courant la traversant. La différence de potentiel est proportionnelle au courant.
 
-b) Donne la relation entre la différence de potentiel aux bornes d'une résistance et le courant la traversant. La différence de potentiel est inversement proportionnelle au courant.
+2) Donne la relation entre la différence de potentiel aux bornes d'une résistance et le courant la traversant. La différence de potentiel est inversement proportionnelle au courant.
 
-c) Donne la relation entre la différence de potentiel aux bornes de n'importe quel dipôle électrique et le courant le traversant. La différence de potentiel est inversement proportionnelle au courant.
+3) Donne la relation entre la différence de potentiel aux bornes de n'importe quel dipôle électrique et le courant le traversant. La différence de potentiel est inversement proportionnelle au courant.
 
-d) Donne la relation entre la différence de potentiel aux bornes de n'importe quel dipôle électrique et le courant le traversant. La différence de potentiel est proportionnelle au courant.
+4) Donne la relation entre la différence de potentiel aux bornes de n'importe quel dipôle électrique et le courant le traversant. La différence de potentiel est proportionnelle au courant.
 
-Réponse correcte : a
+Réponse correcte : 1
 
 ### Question 3
 
-Soit un ampèremètre avec les calibres 5 mA, 10 mA, 0,1 A, 1 A et 5 A. Si je n'ai aucune idée de l'ordre de grandeur du courant qui circule dans le circuit, il vaut mieux commencer par tester le calibre le plus grand.
+_**La résistance est un dipôle électrique actif, c'est-à-dire capable de fournir de l'énergie au circuit.**_
 
-a)
+1) Vrai 
 
-b)
+2) Faux
 
-Réponse correcte : 
+Réponse correcte : 2
 
 ### Question 4
 
-Soit un ampèremètre avec les calibres 5 mA, 10 mA, 0,1 A, 1 A et 5 A. Si je n'ai aucune idée de l'ordre de grandeur du courant qui circule dans le circuit, il vaut mieux commencer par tester le calibre le plus grand.
+Le potentiomètre est une résistance variable
 
-a)
+1) Vrai 
 
-b)
+2) Faux
 
-Réponse correcte : 
+Réponse correcte : 2
 
-### Question 5
-
-Soit un ampèremètre avec les calibres 5 mA, 10 mA, 0,1 A, 1 A et 5 A. Si je n'ai aucune idée de l'ordre de grandeur du courant qui circule dans le circuit, il vaut mieux commencer par tester le calibre le plus grand.
-
-a)
-
-b)
-
-Réponse correcte : 
-
-### Question 6
-
-Soit un ampèremètre avec les calibres 5 mA, 10 mA, 0,1 A, 1 A et 5 A. Si je n'ai aucune idée de l'ordre de grandeur du courant qui circule dans le circuit, il vaut mieux commencer par tester le calibre le plus grand.
-
-a)
-
-b)
-
-Réponse correcte : 
