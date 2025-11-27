@@ -47,6 +47,10 @@ Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
 → Ajouter le lien GitHub correspondant.
 
+[class pour exception pour les chargements de CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/exceptions.py)
+[Exception pour les chargements de CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
+[Exception pour les chargements de CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/area_deplacement.py)
+
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
 
