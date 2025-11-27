@@ -11,7 +11,7 @@ Troch, Stefan
 ### 1. Séance 1 — Cahier des charges
 Quelles parties du cahier des charges avez-vous rédigées ?
 Les avez-vous relues, complétées et corrigées ?
-(Contenu et qualité suffisants.)
+[Fonctionnalité & contraintes techniques](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#contraintes-techniques-et-ergonomique)
 
 ***
 
