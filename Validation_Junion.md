@@ -10,8 +10,11 @@ Junion, Benjamin
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 Quelles parties du cahier des charges avez-vous rédigées ?
+
 https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#crit%C3%A8res-de-validation--acceptation
+
 Les avez-vous relues, complétées et corrigées ?
+
 Tout relu
 
 ***
