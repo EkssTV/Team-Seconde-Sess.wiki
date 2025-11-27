@@ -1,1 +1,1 @@
-test
+# Dans ce channel, nous allons écrire toutes les questions par NPC
