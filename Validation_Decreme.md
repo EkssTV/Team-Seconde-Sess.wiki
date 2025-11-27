@@ -3,7 +3,8 @@
 ***
 
 ## Nom de l’étudiant
-Decreme, Matthieu
+Decreme Matthieu 
+HE202579
 
 ***
 
@@ -32,6 +33,7 @@ Principes orienté-objet : définir, instancier et utiliser.
 *[Command_handler](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
 *[Saves_Loading](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/loading_saves.py)
 *[List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
+*[area_deplacement](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/area_deplacement.py)
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 → [Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
