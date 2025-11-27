@@ -10,8 +10,9 @@ Junion, Benjamin
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 Quelles parties du cahier des charges avez-vous rédigées ?
+https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#crit%C3%A8res-de-validation--acceptation
 Les avez-vous relues, complétées et corrigées ?
-(Contenu et qualité suffisants.)
+Tout relu
 
 ***
 
@@ -19,21 +20,21 @@ Les avez-vous relues, complétées et corrigées ?
 ### 2. Séance 1 — Diagramme UML
 À quelles parties du diagramme de classes avez-vous collaboré ?
 (Contenu et qualité suffisants.)
-
+Object + Object scripting
 ***
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
-→ Ajouter le lien GitHub correspondant.
+→ 
 
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
-→ Ajouter le lien GitHub correspondant.
+→ [Ajouter le lien GitHub correspondant.](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 
 ### 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
-→ Ajouter le lien GitHub correspondant.
+→ [Ajouter le lien GitHub correspondant.](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
