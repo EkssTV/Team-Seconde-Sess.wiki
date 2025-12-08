@@ -48,3 +48,207 @@ Le potentiomètre est une résistance variable
 
 Réponse correcte : 2
 
+### Question 5
+
+_**Voici un schéma électrique, quel serait la résistance équivalente de ce circuit en sachant que R1 vaut 220 Ohms et que R2 vaut 540 Ohms**_
+
+<img width="1536" height="1024" alt="Circuit électrique 1" src="https://github.com/user-attachments/assets/2d5b097d-3203-4f39-b9f4-40d8694272ce" />
+
+
+1) 156.3157 Ohms
+
+2) 780 Ohms
+
+3) 320 Ohms 
+
+4) 3.1415 Ohms
+
+Réponse correcte 2
+
+### Question 6
+
+_**Dans un circuit en série comportant trois résistances R1, R2 et R3, le courant qui circule dans chacune d’elles est :**_
+
+1) Différent dans chaque résistance
+
+2) Identique dans toute la chaîne
+
+3) Nul dans la première mais non nul dans les autres
+
+4) Toujours égal à 5 A
+
+Réponse correcte : 2
+
+
+### Question 7 
+
+_**Une résistance de 120 Ω est traversée par un courant de 0,25 A. Quelle est la tension à ses bornes ?**_
+
+1) 30 V
+
+2) 480 V
+
+3) 120,25 V
+
+4) 0,00208 V
+
+Réponse correcte : 1
+
+### Question 8
+
+_**On augmente la tension dans un circuit composé uniquement d’une résistance. Que se passe-t-il pour le courant ?**_
+
+1) Il reste constant
+
+2) Il diminue
+
+3) Il augmente
+
+4) Il devient infini
+
+Réponse correcte : 3
+
+
+## PROFESSEUR BYTESPEECH
+
+### Question 1 
+
+_**Comment traduit-on "keyboard" en français ?**_
+
+1) Une souris
+
+2) Un clavier
+
+3) Un écran
+
+4) Une carte mère
+
+Réponse correcte : 2
+
+### Question 2
+
+_**Quel est le mot anglais pour « logiciel » ?**_
+
+1) Hardware
+
+2) Network
+
+3) Software
+
+4) Database
+
+Réponse correcte : 3
+
+### Question 3
+
+_**Choose the correct sentence:**_
+
+1) The program run correctly.
+
+2) The program runs correctly.
+
+3) The program running correctly.
+
+4) The program is runs correctly.
+
+Réponse correcte : 2
+
+### Question 4 
+
+_**Choose the correct preposition:**_
+_**“The data is stored ___ the cloud.”**_
+
+1) in
+
+2) on
+
+3) at
+
+4) to
+
+Réponse correcte : 2
+
+### Question 5 
+
+_**Which word describes a physical component of a computer?**_
+
+1) Software
+
+2) Hardware
+
+3) Firmware
+
+4) Shareware
+
+Réponse correcte : 2
+
+### Question 6 
+
+_**Choose the correct sentence:**_
+
+1) The server is restarting now.
+
+2) The server restarting now.
+
+3) The server is restart now.
+
+4) The server are restarting now.
+
+Réponse correcte : 1
+
+### Question 7
+
+_**Choose the correct preposition:**_
+_**“He is working ___ a new mobile application.”**_
+
+1) in
+
+2) about
+
+3) of
+
+4) on
+
+Réponse correcte : 4
+
+### Question 8 
+
+_**What does “update” mean in computing?**_
+
+1) Remove a program
+
+2) Add new hardware
+
+3) Install improvements or corrections
+
+4) Copy system files
+
+Réponse correcte : 3
+
+### Question 9 
+
+_**Which word refers to a harmful program?**_
+
+1) Patch
+
+2) Malware
+
+3) Backup
+
+4) Protocol
+
+Réponse correcte : 2
+
+### Question 10 
+
+_**Comment traduit-on “to troubleshoot” ?**_
+
+1) Programmer
+
+2) Déboguer / résoudre un problème
+
+3) Installer un logiciel
+
+4) Éteindre un ordinateur
+
+Réponse correcte : 2
