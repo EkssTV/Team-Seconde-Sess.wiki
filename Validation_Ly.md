@@ -71,8 +71,10 @@ Utilisation d’au moins trois fonctionnalités parmi :
 * [Première spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/main.py)
 * [Deuxième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
 * [Troisième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
-* [QUatrième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/exceptions.py)
-Deux tests unitaires pertinents.
+* [Quatrième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/exceptions.py)
+
+* [Premier test unitaire pertinent](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_area_class.py)
+* [Deuxième test unitaire pertinent](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_load_csv_area.py)
 → Ajouter le lien GitHub correspondant.
 
 ***
