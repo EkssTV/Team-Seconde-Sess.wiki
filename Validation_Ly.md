@@ -68,10 +68,10 @@ Utilisation d’au moins trois fonctionnalités parmi :
 
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
-[Première spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/main.py)
-[Deuxième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
-[Troisième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
-[QUatrième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/exceptions.py)
+* [Première spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/main.py)
+* [Deuxième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
+* [Troisième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
+* [QUatrième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/exceptions.py)
 Deux tests unitaires pertinents.
 → Ajouter le lien GitHub correspondant.
 
