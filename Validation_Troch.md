@@ -26,14 +26,20 @@ Les avez-vous relues, complétées et corrigées ?
 ### 3. Séance 1 — Base OO
 
 → [création Class Question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
+
 → [Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
+
 → [Questions_CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_data.csv)
+
 → [création class NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_class.py)
+
 → [scripting_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
+
 → [NPC_CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_data.csv)
+
 ### 4. Séance 2 — @property
 @property :permet de créer un **getter** et un **setter** pour contrôler l'accès à un attribut.
- 
+ dans le ficher question_class.py
 ```python 
     #Getter
     @property
@@ -46,24 +52,73 @@ Les avez-vous relues, complétées et corrigées ?
             raise ValueError("Indice de la réponse invalide")
         self._correct_answer = value
 ```
-→ Ajouter le lien GitHub correspondant.
+→ [question_class](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
 
 ### 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
+
 → [scripting_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
+
 → [Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
 
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
-→ Ajouter le lien GitHub correspondant.
+J'ai créé des exceptions au niveau de la lecture des fichiers CSV:
+```python
+  try:
+        with open(file_path,'r',encoding='utf-8') as file:
+            reader = csv.reader(file, delimiter=';')
+            next(reader)
+
+            for line_number, line in enumerate(reader,start=2):
+                if len(line) != 4:
+                    print(f"Ligne {line_number} ignorée, format incorrect : {line}")
+                    continue
+                question_id = int(line[0])
+                question_text = line[1]
+                answers = line[2].split(',')  # transformer la chaîne en liste
+                correct_answer = int(line[3])
+
+                questions = Question(
+                    idQuestion = question_id,
+                    question = question_text,
+                    answers=answers,
+                    correct_answer=correct_answer
+                )
+                dico_questions[question_id] = questions
+    except FileNotFoundError:
+        print(f"Fichier CSV introuvable : {file_path}")
+```
+
+→ [question_scripting](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
+
+→ [npc_scripting](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
+
+
 
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
 
 * expressions régulières
 * filtres et maps
-* fonctions lambda → [Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
+* fonctions lambda 
+changer l'ordre des propositions de réponses.
+```python
+ self.answers.sort(key=lambda x: random.random())
+
+```
+→ [Scripting_question](https://github.com/EkssTV/Team-Seconde-
+
+Sess/blob/origine/main/game/question/question_scripting.py)
+
+```python
+self.answers = [re.sub(r'^\s+|\s+$', '', a) for a in answers]
+```
+
+→ [question_class](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
+
+
 * générateurs (hors property)
 * décorateurs
 → Ajouter trois liens GitHub correspondant.
