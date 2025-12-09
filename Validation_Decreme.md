@@ -81,7 +81,7 @@ Tests unitaires pertinents.
 * [test pour l'ajout d'un objet](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L5)
 * [test pour changer de area](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L13)
 * [test pour save](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L21)
-* [Test pour load(https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L43)
+* [Test pour load](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L43)
 * [Test pour voir l'inv](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L67)
 
 ***
