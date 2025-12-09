@@ -395,3 +395,146 @@ _**Quel répertoire contient généralement les fichiers de configuration systè
 4) /srv
 
 Réponse correcte : 1
+
+
+## PROFESSEUR SUDOQUEEN
+
+### Question 1 
+
+_**Que signifie le sigle HTTP ?**_
+
+1) HyperText Transfer Protocol
+
+2) High Transfer Text Program
+
+3) Hyper Terminal Transport Process
+
+4) Host Transfer Protocol Package
+
+Réponse correcte : 1
+
+### Question 2 
+
+_**Quelle est la réponse HTTP indiquant “Document trouvé, tout va bien” ?**_
+
+1) 301
+
+2) 200
+
+3) 404
+
+4) 503
+
+Réponse correcte : 2
+
+### Question 3 
+
+_**Quel est le rôle principal du DNS ?**_
+
+1) Distribuer des adresses IP automatiquement
+
+2) Convertir un nom de domaine en adresse IP
+
+3) Accélérer la vitesse d’un site web
+
+4) Bloquer les mails non désirés
+
+Réponse correcte : 2
+
+### Question 4 
+
+_**Dans une zone DNS, la ressource SOA contient :**_
+
+1) Le serveur web du domaine
+
+2) Les paramètres principaux de la zone (TTL, serveur maître, serial…)
+
+3) L’adresse mail de l’administrateur système uniquement
+
+4) Les enregistrements MX du domaine
+
+Réponse correcte : 2
+
+### Question 5
+
+_**Quel est le rôle du serveur DHCP ?**_
+
+1) Gérer les connexions HTTP
+
+2) Fournir automatiquement des adresses IP et des paramètres réseau
+
+3) Crypter les communications entre machines
+
+4) Héberger des sites web
+ 
+Réponse correcte : 2
+
+### Question 6 
+
+_**Quel protocole est utilisé pour envoyer un email ?**_
+
+1) FTP
+
+2) POP3
+
+3) SMTP
+
+4) IMAP
+
+Réponse correcte : 3
+
+### Question 7 
+
+_**Quel protocole permet de consulter ses e-mails sans les télécharger définitivement et en gardant la synchronisation ?**_
+
+1) IMAP
+
+2) SMTP
+
+3) SSH
+
+4) DHCP
+ 
+Réponse correcte : 1
+
+### Question 8 
+
+_**Dans l’URI “https://example.com:443/home/index.html”, la partie “443” correspond :**_
+
+1) Au sous-domaine
+
+2) Au port utilisé
+
+3) Au protocole
+
+4) À la ressource demandée
+
+Réponse correcte : 2
+
+### Question 9 
+
+_**Quel type d’enregistrement DNS indique le serveur de messagerie d’un domaine ?**_
+
+1) A
+
+2) AAAA
+
+3) MX
+
+4) CNAME
+
+Réponse correcte : 3
+
+### Question 10 
+
+_**Quel protocole sécurisé est utilisé pour accéder à une page web en cryptant les échanges ?**_
+
+1) HTTP
+
+2) HTTPS
+
+3) FTP
+
+4) TELNET
+
+Réponse correcte : 2
