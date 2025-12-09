@@ -252,3 +252,146 @@ _**Comment traduit-on “to troubleshoot” ?**_
 4) Éteindre un ordinateur
 
 Réponse correcte : 2
+
+
+## PROFESSEUR KERNELOV DISTROVICH
+
+### Question 1
+
+_**Quelle commande permet d’afficher la liste des fichiers dans un répertoire ?**_
+
+1) cd
+
+2) ls
+
+3) rm
+
+4) pwd
+
+Réponse correcte : 2
+
+### Question 2 
+
+_**Quelle commande permet de se déplacer dans un autre dossier ?**_
+
+1) goto
+
+2) cd
+
+3) open
+
+4) path
+
+Réponse correcte : 2
+
+### Question 3 
+
+_**Quel répertoire contient normalement les exécutables essentiels du système ?**_
+
+1) /usr/share
+
+2) /bin
+
+3) /tmp
+
+4) /home/root
+
+Réponse correcte : 2
+
+### Question 4 
+
+_**Quelle commande permet de copier un fichier ?**_
+
+1) cp
+
+2) mv
+
+3) rename
+
+4) clone
+
+Réponse correcte : 1
+
+### Question 5 
+
+_**Que signifie le droit “x” dans les permissions Linux ?**_
+
+1) Lecture
+
+2) Exécution
+
+3) Suppression
+
+4) Modification
+
+Réponse correcte : 2
+
+### Question 6 
+
+_**Quel utilisateur possède tous les droits sur le système ?**_
+
+1) guest
+
+2) admin
+
+3) root
+
+4) super
+
+Réponse correcte : 3
+
+### Question 7 
+
+_**Quelle commande permet d’afficher les processus en cours ?**_
+
+1) scanproc
+
+2) ls -p
+
+3) ps
+
+4) procview
+
+Réponse correcte : 3
+
+### Question 8 
+
+_**Quelle commande permet de tester la connectivité avec une adresse IP ?**_
+
+1) connect
+
+2) ping
+
+3) iptest
+
+4) ifup
+
+Réponse correcte : 2
+
+### Question 9 
+
+ À quoi sert un gestionnaire de paquets (package manager) ?
+
+1) À créer un nouvel OS
+
+2) À télécharger, installer et mettre à jour des programmes
+
+3) À gérer les partitions du disque
+
+4) À sécuriser le noyau
+
+Réponse correcte : 2
+
+### Question 10 
+
+_**Quel répertoire contient généralement les fichiers de configuration système ?**_
+
+1) /etc
+
+2) /run
+
+3) /opt
+
+4) /srv
+
+Réponse correcte : 1
