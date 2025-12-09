@@ -28,12 +28,22 @@ Les avez-vous relues, complétées et corrigées ?
 Principes orienté-objet : définir, instancier et utiliser.
 → Ajouter le lien GitHub correspondant.
 #### Code écrit :
-*[Gui](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/gui/gui_class.py)
-*[Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
-*[Command_handler](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
-*[Saves_Loading](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/loading_saves.py)
-*[List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
-*[area_deplacement](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/area_deplacement.py)
+
+* [Gui](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/gui/gui_class.py)
+
+* [Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
+
+* [Command_handler](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
+
+* [Saves_Loading](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/loading_saves.py)
+
+* [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
+
+* [area_deplacement](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/area_deplacement.py)
+
+* [speak_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/speak_script.py)
+
+* [expetion](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 → [Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
@@ -51,20 +61,28 @@ Définir votre propre exception, l’utiliser à bon escient, la lancer et l’a
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
 
-* expressions régulières 
+* expressions régulières => [Regex](https://github.com/EkssTV/Team-Seconde-Sess/blob/4670ca5a4f6f4171e75ecfbff3f6330ae7ed82a7/game/scripts/area_deplacement.py#L47)
+
 * filtres et maps
+
 * fonctions lambda => [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
+
 * générateurs (hors property)
-* décorateurs => [Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
-→ Ajouter trois liens GitHub correspondant.
+
+* décorateurs => [Ligne 104 et 114](https://github.com/EkssTV/Team-Seconde-Sess/blob/4375efbe2ed6ea865bd431f1db790a0ef6c71398/game/player/player_class.py#L104)
 
 ***
 
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
 Deux spécifications bien rédigées.
-Deux tests unitaires pertinents.
-→ Ajouter le lien GitHub correspondant.
+
+Tests unitaires pertinents.
+* [test pour l'ajout d'un objet](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L5)
+* [test pour changer de area](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L13)
+* [test pour save](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L21)
+* [Test pour load(https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L43)
+* [Test pour voir l'inv](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L67)
 
 ***
 
