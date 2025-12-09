@@ -44,7 +44,9 @@ Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
-→ [Saves_Loading](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/loading_saves.py)
+→ [Exeption](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
+→ [saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
+
 
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
