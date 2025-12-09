@@ -83,7 +83,9 @@ Spécifications bien rédigées.
 * [README COMMAND SCRIPT MAGNAGER](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_command_script_magnager.md)
 * [README LOADING SAVES](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_loading_saves.md)
 * [README SAVED PALAYER](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_saved_player.md)
+
 Tests unitaires pertinents.
+
 * [test pour l'ajout d'un objet](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L5)
 * [test pour changer de area](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L13)
 * [test pour save](https://github.com/EkssTV/Team-Seconde-Sess/blob/68aca807795e9d2c951f61b42ac980987b1f3871/test/test_player.py#L21)
