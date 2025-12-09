@@ -75,7 +75,6 @@ Utilisation d’au moins trois fonctionnalités parmi :
 
 * [Premier test unitaire pertinent](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_area_class.py)
 * [Deuxième test unitaire pertinent](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_load_csv_area.py)
-→ Ajouter le lien GitHub correspondant.
 
 ***
 
