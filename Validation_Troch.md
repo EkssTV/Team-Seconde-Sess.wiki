@@ -32,7 +32,20 @@ Les avez-vous relues, complétées et corrigées ?
 → [scripting_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
 → [NPC_CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_data.csv)
 ### 4. Séance 2 — @property
-@property : utilisation des getters et setters.
+@property :permet de créer un **getter** et un **setter** pour contrôler l'accès à un attribut.
+ 
+```python 
+    #Getter
+    @property
+    def correct_answer(self):
+        return self._correct_answer
+    #Setter
+    @correct_answer.setter
+    def correct_answer(self,value):
+        if value == 0 or value > len(self.answers):
+            raise ValueError("Indice de la réponse invalide")
+        self._correct_answer = value
+```
 → Ajouter le lien GitHub correspondant.
 
 ### 5. Séance 2 — Containers
