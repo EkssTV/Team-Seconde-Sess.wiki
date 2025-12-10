@@ -541,15 +541,157 @@ Réponse correcte : 2
 
 ## PROFESSEUR HYPERTEXT
 
-### Question 1 
+### Question 1
 
-_**Quel sera le résultat de ce code ?**_
+_**Que renvoie l’expression suivante ?**_
 
+"5" - 2
+
+
+1) "3"
+
+2) 3
+
+3) "52"
+
+4) NaN
+
+Réponse correcte : 2
+
+### Question 2
+
+_**Quel est le résultat ?**_
+
+let a = [1, 2, 3];
+a[3] = 10;
+console.log(a.length);
+
+
+1) 3
+
+2) 4
+
+3) 10
+
+4) undefined
+
+Réponse correcte : 2
+
+### Question 3
+
+_**Laquelle des comparaisons est vraie ?**_
+
+1) 0 == "0"
+
+2) 0 === "0"
+
+3) " " === 0
+
+4) false === 0
+
+Réponse correcte : 1
+
+### Question 4
+
+_**Quel est le résultat de :**_
+
+typeof null
+
+
+1) "null"
+
+2) "undefined"
+
+3) "object"
+
+4) "primitive"
+
+Réponse correcte : 3
+
+### Question 5
+
+_**Quelle boucle permet de parcourir directement les valeurs d’un tableau ?**_
+
+1) for (let i = 0; i < arr.length; i++)
+
+2) for (let key in arr)
+
+3) for (let value of arr)
+
+4) foreach(arr)
+
+Réponse correcte : 3
+
+### Question 6
+
+_**Quelle ligne extrait le premier élément d’un tableau dans une variable x ?**_
+
+1) let { x } = array;
+
+2) let [ x ] = array;
+
+3) let ( x ) = array;
+
+4) let array -> x;
+
+Réponse correcte : 2
+
+### Question 7
+
+_**Lequel de ces éléments est considéré comme “falsy” ?**_
+
+1) "false"
+
+2) []
+
+3) 0
+
+4) {}
+
+Réponse correcte : 3
+
+### Question 8
+
+_**Que renvoie l’expression suivante ?**_
+
+console.log(0 || "Hello");
+
+
+1) 0
+
+2) Hello
+
+3) undefined
+
+4) false
+
+Réponse correcte : 2
+
+### Question 9 
+
+_**Laquelle de ces affirmations est correcte ?**_
+
+1) slice() modifie le tableau d’origine
+
+2) splice() renvoie toujours un nouveau tableau sans rien modifier
+
+3) slice() crée une copie du tableau
+
+4) splice() ne fonctionne que sur des chaînes
+
+Réponse correcte : 3
+
+### Question 10 
+
+_**Que se passe-t-il ?**_
+
+if (true) {
+  let x = 5;
+}
 console.log(x);
-var x = 10;
 
 
-1) 10
+1) 5
 
 2) undefined
 
@@ -557,146 +699,4 @@ var x = 10;
 
 4) null
 
-Réponse correcte : 2
-
-### Question 2 
-
-_**Qu’est-ce qu’une closure (fermeture) en JavaScript ?**_
-
-1) Une fonction qui retourne toujours une autre fonction
-
-2) Une fonction qui se souvient de son environnement lexical même après que sa portée d’origine a disparu
-
-3) Une méthode réservée aux classes
-
-4) Une fonction qui ne peut pas accéder aux variables globales
-
-Réponse correcte : 2
-
-### Question 3 
-
-_**Quelle méthode d’une Promise permet de capturer une erreur ?**_
-
-1) .solve()
-
-2) .await()
-
-3) .catch()
-
-4) .done()
-
 Réponse correcte : 3
-
-### Question 4 
-
-_**Dans l’Event Loop, les callbacks provenant des Promises résolues sont exécutés :**_
-
-1) Dans la task queue (macrotasks)
-
-2) Dans la microtask queue
-
-3) Avant tout code synchrone
-
-4) Après un délai obligatoire de 4 ms
-
-Réponse correcte : 2
-
-### Question 5
-
-_**Quelle syntaxe extrait correctement les propriétés a et b d’un objet ?**_
-
-1) let (a, b) = obj;
-
-2) let { a, b } = obj;
-
-3) let [a, b] = obj;
-
-4) let a = obj->a, b = obj->b;
-
-Réponse correcte : 2
-
-### Question 6 
-
-_**Quel est le lien entre deux objets créés avec le même constructeur ?**_
-
-1) Ils ont le même prototype
-
-2) Ils héritent tous de Object sans prototype
-
-3) Ils sont strictement égaux
-
-4) Ils n’ont aucun lien particulier
-
-Réponse correcte : 1
-
-Question 7 
-
-_**Dans une classe JavaScript, quel mot-clé permet d’hériter d’une autre classe ?**_
-
-1) extends
-
-2) inherit
-
-3) parent
-
-4) prototype
- 
-Réponse correcte : 1
-
-### Question 8 
-
-_**Quelle affirmation est correcte ?**_
-
-1) await ne peut être utilisé que dans une fonction marquée async
-
-2) await fonctionne uniquement dans le navigateur
-
-3) await bloque tout le thread
-
-4) async remplace totalement Promise
-
-Réponse correcte : 1
-
-### Question 9 
-
-_**Dans le code suivant, que vaut this dans la fonction f ?**_
-
-const obj = {
-  a: 1,
-  f() {
-    return this.a;
-  }
-};
-const g = obj.f;
-console.log(g());
-
-
-1) 1
-
-2) undefined
-
-3) null
-
-4) Le code ne fonctionne pas
-
-Réponse correcte : 2
-
-Question 10
-
-_**Que va afficher ce code ?**_
-
-const arr1 = [1, 2];
-const arr2 = arr1;
-arr2.push(3);
-console.log(arr1);
-
-
-1) [1, 2]
-
-2) [1, 2, 3]
-
-3) [3]
-
-4) Erreur : push n'existe pas
-
-Réponse correcte : 2
