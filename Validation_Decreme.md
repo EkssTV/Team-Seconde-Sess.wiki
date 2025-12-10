@@ -114,30 +114,30 @@ Tests unitaires pertinents.
 
 - Mise en place de bonnes pratiques (organisation des fichiers, commentaires)
 
-### 🧩 Dans l’organisation
+### Dans l’organisation
 - Participation active aux réunions d’équipe et à la définition des priorités  
 - Répartition claire des tâches via GitHub Project  
 - Coordination avec les membres du groupe pour assurer une progression cohérente  
 
 ---
 ### 10. Séance 3 — Git
-#### 📝 Format de noms de commits
+#### Format de noms de commits
 Format inspiré de *Conventional Commits* :
 - `Add …` — nouvelle fonctionnalité  
 - `Update …` — correction de bug et mise à jour de fichier 
 
 
-#### 🔢 Nombre de commits
+#### Nombre de commits
 - **Nombre de commits** : 65  
 - **Additions** : 2578 lignes ajoutées  
 - **Suppressions** : 1117 lignes supprimées  
 
-#### 🌿 Utilisation de branches
+#### Utilisation de branches
 - Une branche pour mes ajouts : Ekss'-branch
 - Fusion via pull requests pour permettre la revue de code  
 - Branche `origin/main` maintenue propre et stable
 
-#### 📌 Autres éléments pertinents
+#### Autres éléments pertinents
 - Résolution de conflits lors de merges  
 - Historique vérifié régulièrement pour garder un projet propre  
 - Respect des bonnes pratiques Git (commits fréquents, messages clairs, branches isolées,Wiki, GitHub Projetc)
