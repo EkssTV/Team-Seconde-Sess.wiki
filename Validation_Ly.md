@@ -12,7 +12,8 @@ Ly, Grégory
 Quelles parties du cahier des charges avez-vous rédigées ?
 Les avez-vous relues, complétées et corrigées ?
 (Contenu et qualité suffisants.)
-
+[Données, stockage et intégration](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#donn%C3%A9es-stockage-et-int%C3%A9gration)
+[Livrables, planning et jalons du projet](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#livrables-planning-et-jalons-du-projet)
 ***
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
