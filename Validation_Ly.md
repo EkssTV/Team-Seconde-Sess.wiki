@@ -93,9 +93,9 @@ en pratique
 
 dans l’organisation
 
-* Participation active aux réunions d’équipe et à la définition des priorités
+> Participation active aux réunions d’équipe et à la définition des priorités
 
-* Motivation du groupe et gestion des conflits.
+> Motivation du groupe et gestion des conflits.
 
 ### 10. Séance 3 — Git
 Expliquer votre usage de Git : 
@@ -106,12 +106,16 @@ Apport ciblé sur des fonctionnalités spécifiques
 
 * nombre de commits
 > Nombre de commits : 18
+
 > Additions : 654 lignes ajoutées
+
 > Suppressions : 108 lignes supprimées
 
 * utilisation de branches
 > une branche pour les ajouts grégory ly
+
 > une branche pour la version console
+
 > autres éléments pertinents
 ## Bonus
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
