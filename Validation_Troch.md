@@ -216,18 +216,39 @@ J'ai repris qu'une partie des fonctions de tests de ces deux fichiers. Ces fichi
 ***
 
 ## Comprendre et participer à l’organisation d’un projet informatique
-### 9. Séance 3 — Participation
-Expliquer votre apport dans le projet :
 
-* en pratique
-* dans l’organisation
-### 10. Séance 3 — Git
-Expliquer votre usage de Git :
+9. Séance 3 — Participation
+En pratique
 
-* format de noms de commits
-* nombre de commits
-* utilisation de branches
-* autres éléments pertinents
+
+Développement de différents packages : 
+
+→ [Package Npc] (https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/npc)
+
+→ [Package Questions] (https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/question)
+
+Développement des différentes pages de tests liées :
+
+→ [test_questions](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_questions.py)
+
+
+→ [test_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_NPC.py)
+
+ces packages comprennent des class, des fichiers scriptings aninsi que des fichiers README.
+
+Correction de bugs identifiés lors de le l'implémentation de ce packages dans le main.
+
+Amélioration de ma structure du code pour le rendre plus lisible et maintenable
+
+Mise en place de bonnes pratiques (organisation des fichiers, commentaires)
+
+Dans l’organisation
+
+* Rédaction et planification de réunion.
+* Suivi des taches et de l'avancement de chacun + Coordination des implémentations mixtes.
+* Etablissement d'une organisation autour de l'avancement nécéssaire du projet.
+
+
 ## Bonus
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
