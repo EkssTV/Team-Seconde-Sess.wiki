@@ -102,17 +102,17 @@ Expliquer votre usage de Git :
 Apport ciblé sur des fonctionnalités spécifiques
 
 * format de noms de commits
-- **Respect des conventions, avec des messages clairs. Avec des erreurs (pas dans la bonne branche, push sans changer le commentaire)
+> Respect des conventions, avec des messages clairs. Avec des erreurs (pas dans la bonne branche, push sans changer le commentaire)
 
 * nombre de commits
-- Nombre de commits : 18
-- Additions : 654 lignes ajoutées
-- Suppressions : 108 lignes supprimées
+> Nombre de commits : 18
+> Additions : 654 lignes ajoutées
+> Suppressions : 108 lignes supprimées
 
 * utilisation de branches
-- une branche pour les ajouts grégory ly
-- une branche pour la version console
-* autres éléments pertinents
+> une branche pour les ajouts grégory ly
+> une branche pour la version console
+> autres éléments pertinents
 ## Bonus
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
