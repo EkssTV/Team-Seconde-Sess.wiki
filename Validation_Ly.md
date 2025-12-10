@@ -20,6 +20,7 @@ Les avez-vous relues, complétées et corrigées ?
 ### 2. Séance 1 — Diagramme UML
 À quelles parties du diagramme de classes avez-vous collaboré ?
 (Contenu et qualité suffisants.)
+[]
 
 ***
 
