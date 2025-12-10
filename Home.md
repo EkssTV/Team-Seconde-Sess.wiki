@@ -110,3 +110,5 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 > Update des csv, interaction avec les npc et le systeme d'object introduit
 * Mardi 9 décembre 
 > Ajout de la vision du jeu sur la console, ajout des READMEs, ajout des tests, update des scripts,...
+*Mercredi 10 décembre
+> Ajout de readme pour les packages NPC,questions,Objets,area. Update des docstring, ajout de scripts tests..
