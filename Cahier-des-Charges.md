@@ -213,7 +213,7 @@ _Le but est de concentrer les efforts sur_ **_l'écriture, la jouabilité et l'e
 
 ### Types de données utilisées
 
-_Le jeu manipulera plusieurs types de données structurées, organisées en fichiers_ **_JSON_** _afin d'assurer la flexibilité et la simplicité d'évolution du contenu._
+_Le jeu manipulera plusieurs types de données structurées, organisées en fichiers_ **_CSV_** _afin d'assurer la flexibilité et la simplicité d'évolution du contenu._
 
 _Les principales catégories de données seront :_
 
@@ -222,14 +222,14 @@ _Les principales catégories de données seront :_
 _Contenant la narration, les dialogues, les choix possibles, les conséquences et les embranchements.  
 Exemple de structure :_
 
-_« Insérer exemple »_
+<img width="896" height="1436" alt="image" src="https://github.com/user-attachments/assets/1a2b8826-f034-4f0c-a479-d726025e2fd2" />
 
 #### Données de joueur
 
 _Informations relatives à la progression, aux objets collectés et aux choix effectués.  
 Exemple :_
 
-_« Insérer exemple »_
+<img width="2869" height="81" alt="image" src="https://github.com/user-attachments/assets/23b28acc-d721-485f-9e67-146d61cd111e" />
 
 #### **Données d'inventaire :**
 
