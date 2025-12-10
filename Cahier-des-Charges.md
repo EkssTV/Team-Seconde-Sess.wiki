@@ -227,9 +227,6 @@ Exemple de structure :_
 #### Données de joueur
 
 _Informations relatives à la progression, aux objets collectés et aux choix effectués.  
-Exemple :_
-
-<img width="2869" height="81" alt="image" src="https://github.com/user-attachments/assets/23b28acc-d721-485f-9e67-146d61cd111e" />
 
 #### **Données d'inventaire :**
 
