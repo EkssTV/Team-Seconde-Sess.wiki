@@ -85,23 +85,23 @@ Ils sont venus manger une frite à la maison, ça a permis de souder les liens e
 ### 10. Séance 3 — Git
 Expliquer votre usage de Git :
 
-👤 Boureym0 (#4)
+****👤 Boureym0 (#4)****
 
-Nombre de commits : 10
+**Nombre de commits :** _10_
 
-Additions : 161 lignes ajoutées
+**Additions :**_ 161 lignes ajoutées_
 
-Suppressions : 49 lignes supprimées
+**Suppressions :** _49 lignes supprimées_
 
-Format de commits : Commits simples et fonctionnels
+**Format de commits :** _Commits simples et fonctionnels_
 
-Branches : Benjamin
+**Branches :** _Benjamin_
 
-Autres éléments :
+**Autres éléments :**
 
-Contributions réparties sur les dernières périodes
+_Contributions réparties sur les dernières périodes_
 
-Soutien ponctuel sur des tâches ciblées
+_Soutien ponctuel sur des tâches ciblées_
 
 ## Bonus
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
