@@ -76,7 +76,10 @@ Deux tests unitaires pertinents.
 Expliquer votre apport dans le projet :
 
 * en pratique
+J'ai gérer tout ce qui concerne les fonctionnalités des objets dans le jeu. Programmation des scripts, classes, gestion des erreurs, ...
+En ce qui concerne le github, j'ai énormement contribuer au développement du scénario du jeu, de part les questions des npcs, créations de la map, ...
 * dans l’organisation
+Ils sont venus manger une frite à la maison, ça a permis de souder les liens entre nous
 ### 10. Séance 3 — Git
 Expliquer votre usage de Git :
 
