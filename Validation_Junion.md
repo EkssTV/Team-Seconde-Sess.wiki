@@ -81,7 +81,12 @@ J'ai gérer tout ce qui concerne les fonctionnalités des objets dans le jeu. Pr
 En ce qui concerne le github, j'ai énormement contribuer au développement du scénario du jeu, de part les questions des npcs, créations de la map, ...
 * dans l’organisation
 
-Ils sont venus manger une frite à la maison, ça a permis de souder les liens entre nous
+Support ponctuel à l’équipe projet 
+
+Contribution mineure à certaines tâches de suivi 
+
+Contribution à la dynamique du projet
+
 ### 10. Séance 3 — Git
 Expliquer votre usage de Git :
 
