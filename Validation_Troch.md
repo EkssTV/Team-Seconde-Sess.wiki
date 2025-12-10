@@ -150,6 +150,25 @@ changer l'ordre des propositions de réponses.
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
 Deux spécifications bien rédigées.
+Dockstring rédigée par mes soins et revue par l'IA pour une meilleure clarté (utilisation de phrases courtes & concises )
+
+→[question_class](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
+
+→[question_scripting](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
+
+→[npc_class](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_class.py)
+
+→[npc_scipting](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
+
+Ajout de README.MD pour une meilleure explication de ce qui est attendu par chaque package
+
+→[npc_README](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/README.md)
+
+→[question_README](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/README.md)
+
+
+
+
 Deux tests unitaires pertinents.
 
 ```python
