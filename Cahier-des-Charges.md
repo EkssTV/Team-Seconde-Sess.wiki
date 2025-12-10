@@ -220,9 +220,6 @@ _Les principales catégories de données seront :_
 #### Données de scénario
 
 _Contenant la narration, les dialogues, les choix possibles, les conséquences et les embranchements.  
-Exemple de structure :_
-
-<img width="896" height="1436" alt="image" src="https://github.com/user-attachments/assets/1a2b8826-f034-4f0c-a479-d726025e2fd2" />
 
 #### Données de joueur
 
