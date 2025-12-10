@@ -87,7 +87,7 @@ en pratique
 * Implémentation de fonctionnalités : 
 > [tout le package Area](https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/area)
 
-> Correction des fautes d'orthographes du paquet
+> Correction des fautes d'orthographes du projet
 
 > [Correction du projet en implémentant la possibilité de jouer l'application en console](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
 
@@ -101,7 +101,7 @@ dans l’organisation
 Expliquer votre usage de Git : 
 Apport ciblé sur des fonctionnalités spécifiques
 * format de noms de commits
-Format de commits : Respect des conventions, avec des messages clairs. Avec des erreurs (pas dans la bonne branche, push sans changer le commentaire)
+Respect des conventions, avec des messages clairs. Avec des erreurs (pas dans la bonne branche, push sans changer le commentaire)
 * nombre de commits
 Nombre de commits : 18
 Additions : 654 lignes ajoutées
