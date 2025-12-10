@@ -108,19 +108,41 @@ changer l'ordre des propositions de réponses.
  self.answers.sort(key=lambda x: random.random())
 
 ```
-→ [Scripting_question](https://github.com/EkssTV/Team-Seconde-
-
-Sess/blob/origine/main/game/question/question_scripting.py)
+→ [Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
 
 ```python
-self.answers = [re.sub(r'^\s+|\s+$', '', a) for a in answers]
+ cleaned_answers = []  # Création d'une liste réponse
+
+        for i in answers:
+            cleaned_a = re.sub(r'^\s+|\s+$', '', i)         # Suppression des espaces devant et derrière avec REGEX
+            cleaned_answers.append(cleaned_a)
+
+        self.answers = cleaned_answers
 ```
 
 → [question_class](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
 
 
 * générateurs (hors property)
+
 * décorateurs
+```python
+ # Setter
+    @correct_answer.setter
+    def correct_answer(self, value):
+        """
+        Définit l’index de la réponse correcte avec validation.
+
+        Raises:
+            ValueError : si l’index est invalide.
+        """
+        if value == 0 or value > len(self.answers):
+            raise ValueError("Indice de la réponse invalide")
+        self._correct_answer = value
+
+```
+→ [question_class](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
+
 → Ajouter trois liens GitHub correspondant.
 
 ***
@@ -129,7 +151,48 @@ self.answers = [re.sub(r'^\s+|\s+$', '', a) for a in answers]
 ### 8. Séance 3 — Spécifications et tests unitaires
 Deux spécifications bien rédigées.
 Deux tests unitaires pertinents.
-→ Ajouter le lien GitHub correspondant.
+
+```python
+# Charger le CSV et renvoyer un dictionnaire
+def test_load_csv_npc():
+    npcs = load_csv_npc()
+    assert isinstance(npcs, dict)        # doit renvoyer un dict
+    assert len(npcs) > 0                 # il doit y avoir au moins un NPC
+
+```
+→ [test_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_NPC.py)
+
+
+```python
+#Test de la méthode correct Answer
+
+def test_verify_correct_answer():
+    q1 = Question(
+        idQuestion=1,
+        question="La réponse est la Réponse 1",
+        answers=["Réponse1","Réponse2","Réponse3","Réponse4"],
+        correct_answer=1
+    )
+    # Je teste ça ( une fois false, une fois true) j'ai volontairement fait +1 car dans le CSV 1ere reponse =1
+    assert q1.verify(1) is True
+
+    assert q1.verify(2) is False
+    assert q1.verify(3) is False
+    assert q1.verify(4) is False
+
+    # Test du setter correct_answer
+    q1.correct_answer = 2
+    assert q1.correct_answer == 2  # setter fonctionne
+
+    # Setter doit lever ValueError si indice invalide
+    with pytest.raises(ValueError):
+        q1.correct_answer = 5  # trop grand
+
+```
+
+→ [test_questions](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_questions.py)
+
+J'ai repris qu'une partie des fonctions de tests de ces deux fichiers. Ces fichiers sont très utiles !
 
 ***
 
