@@ -82,16 +82,27 @@ Utilisation d’au moins trois fonctionnalités parmi :
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
-Expliquer votre apport dans le projet :
-
+Expliquer votre apport dans le projet 
 * en pratique
+* * Implémentation de fonctionnalités : 
+> > [tout le package Area](https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/area)
+> > Correction des fautes d'orthographes du paquet
+> > [Correction du projet en implémentant la possibilité de jouer l'application en console](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
 * dans l’organisation
+* * Participation active aux réunions d’équipe et à la définition des priorités
+* * Motivation du groupe et gestion des conflits.
 ### 10. Séance 3 — Git
-Expliquer votre usage de Git :
-
+Expliquer votre usage de Git : 
+Apport ciblé sur des fonctionnalités spécifiques
 * format de noms de commits
+Format de commits : Respect des conventions, avec des messages clairs. Avec des erreurs (pas dans la bonne branche, push sans changer le commentaire)
 * nombre de commits
+Nombre de commits : 18
+Additions : 654 lignes ajoutées
+Suppressions : 108 lignes supprimées
 * utilisation de branches
+une branche pour les ajouts grégory ly
+une branche pour la version console
 * autres éléments pertinents
 ## Bonus
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
