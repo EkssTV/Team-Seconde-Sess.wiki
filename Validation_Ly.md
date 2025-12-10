@@ -105,13 +105,13 @@ Apport ciblé sur des fonctionnalités spécifiques
 - **Respect des conventions, avec des messages clairs. Avec des erreurs (pas dans la bonne branche, push sans changer le commentaire)
 
 * nombre de commits
-- **Nombre de commits : 18
-- **Additions : 654 lignes ajoutées
-- **Suppressions : 108 lignes supprimées
+- Nombre de commits : 18
+- Additions : 654 lignes ajoutées
+- Suppressions : 108 lignes supprimées
 
 * utilisation de branches
-- **une branche pour les ajouts grégory ly
-- **une branche pour la version console
+- une branche pour les ajouts grégory ly
+- une branche pour la version console
 * autres éléments pertinents
 ## Bonus
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
