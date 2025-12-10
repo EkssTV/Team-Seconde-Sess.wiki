@@ -61,10 +61,13 @@ Utilisation d’au moins trois fonctionnalités parmi :
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
 Deux spécifications bien rédigées.
+
 [Docstring object_exceptions.py] ()
-[README.md de l'objet]()
+
+[README.md de l'objet] ()
 Deux tests unitaires pertinents.
 → [test_object_scripting]()
+
 
 ***
 
