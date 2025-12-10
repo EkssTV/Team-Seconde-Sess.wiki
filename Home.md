@@ -106,6 +106,7 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 > Update totale, GUI 4.0 done, Patch note, Save and load, Home screen
 * Mardi 25 Novembre
 > Ajout du déplacement et des commandes de base
-* Mercredi 26
+* Mercredi 26 Novembre
 > Update des csv, interaction avec les npc et le systeme d'object introduit
-
+* Mardi 9 décembre 
+> Ajout de la vision du jeu sur la console, ajout des READMEs, ajout des tests, update des scripts,...
