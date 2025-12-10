@@ -85,10 +85,15 @@ Ils sont venus manger une frite à la maison, ça a permis de souder les liens e
 ### 10. Séance 3 — Git
 Expliquer votre usage de Git :
 
-* format de noms de commits
-* nombre de commits
-* utilisation de branches
-* autres éléments pertinents
+👤 Boureym0 (#4)
+Nombre de commits : 10
+Additions : 161 lignes ajoutées
+Suppressions : 49 lignes supprimées
+Format de commits : Commits simples et fonctionnels
+Branches : Benjamin
+Autres éléments :
+Contributions réparties sur les dernières périodes
+Soutien ponctuel sur des tâches ciblées
 ## Bonus
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
