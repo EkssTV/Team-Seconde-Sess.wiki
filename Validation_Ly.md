@@ -86,6 +86,7 @@ Expliquer votre apport dans le projet
 en pratique
 * Implémentation de fonctionnalités : 
 > [tout le package Area](https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/area)
+
 > Correction des fautes d'orthographes du paquet
 
 > [Correction du projet en implémentant la possibilité de jouer l'application en console](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
