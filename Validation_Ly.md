@@ -59,8 +59,8 @@ Définir votre propre exception, l’utiliser à bon escient, la lancer et l’a
 Utilisation d’au moins trois fonctionnalités parmi :
 
 * [expressions régulières](https://github.com/EkssTV/Team-Seconde-Sess/blob/5a49af2fdaebc315563f7d103bc4e355748a27a1/game/area/area_class.py#L45)
-* filtres et maps
-* [fonctions lambda](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
+* [filtres et maps](https://github.com/EkssTV/Team-Seconde-Sess/blob/5a49af2fdaebc315563f7d103bc4e355748a27a1/game/area/area_scripting.py#L65)
+* [fonctions lambda](https://github.com/EkssTV/Team-Seconde-Sess/blob/5a49af2fdaebc315563f7d103bc4e355748a27a1/game/area/area_scripting.py#L65)
 
 * générateurs (hors property)
 * décorateurs
