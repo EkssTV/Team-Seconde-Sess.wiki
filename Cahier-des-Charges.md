@@ -238,15 +238,15 @@ Liste des objets disponibles, leurs descriptions et leur usage potentiel.
 ### Stockage des données
 
 - Les fichiers JSON seront stockés dans un **répertoire local du jeu** (ex. /data/ ou /saves/).
+- Les fichiers CSV seront stockés dans chaque package correspondant a sa propre fonctionnalité.
 - Chaque sauvegarde de partie sera enregistrée dans un fichier séparé portant le nom du joueur ou un identifiant unique.
 - Le chargement et la sauvegarde seront effectués automatiquement à certains moments clés du jeu (début, fin de scène, sortie du jeu).
 - Aucune donnée ne sera transmise à un serveur externe : tout sera **stocké localement**, garantissant la confidentialité du joueur.
 
 ### Intégration et gestion
 
-- Le moteur du jeu lira dynamiquement les fichiers JSON pour construire les scènes, dialogues et interactions à la volée.
-- L'utilisation du JSON permettra au client (ou à de futurs contributeurs) de **modifier ou ajouter du contenu** (scènes, personnages, objets) **sans toucher au code source**.
-- Une interface simple (ou un script Python dédié) pourra être créée pour **éditer les fichiers JSON** sans erreurs de syntaxe.
+- Le moteur du jeu lira dynamiquement les fichiers CSV pour construire les scènes, dialogues et interactions à la volée.
+- L'utilisation des csv permettra au client (ou à de futurs contributeurs) de **modifier ou ajouter du contenu** (scènes, personnages, objets) **sans toucher au code source**.
 
 ### Sauvegarde et restauration
 
