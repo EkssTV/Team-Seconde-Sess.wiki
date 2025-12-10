@@ -96,17 +96,56 @@ Tests unitaires pertinents.
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
-Expliquer votre apport dans le projet :
 
-* en pratique
-* dans l’organisation
+### 🔧 En pratique
+- Développement de fonctionnalités clés : implémentation de 
+* [Gui](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/gui/gui_class.py)
+* [Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
+* [Command_handler](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
+* [Saves_Loading](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/loading_saves.py)
+* [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
+* [area_deplacement](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/area_deplacement.py)
+* [speak_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/speak_script.py)
+* [expetion](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
+
+- Correction de bugs identifiés lors des tests internes  
+
+- Amélioration de ma structure du code pour le rendre plus lisible et maintenable  
+
+- Mise en place de bonnes pratiques (organisation des fichiers, commentaires)
+
+### 🧩 Dans l’organisation
+- Participation active aux réunions d’équipe et à la définition des priorités  
+- Répartition claire des tâches via GitHub Project  
+- Coordination avec les membres du groupe pour assurer une progression cohérente  
+
+---
 ### 10. Séance 3 — Git
-Expliquer votre usage de Git :
+#### 📝 Format de noms de commits
+Format inspiré de *Conventional Commits* :
+- `Add …` — nouvelle fonctionnalité  
+- `Update …` — correction de bug et mise à jour de fichier 
 
-* format de noms de commits
-* nombre de commits
-* utilisation de branches
-* autres éléments pertinents
+
+#### 🔢 Nombre de commits
+- **Nombre de commits** : 65  
+- **Additions** : 2578 lignes ajoutées  
+- **Suppressions** : 1117 lignes supprimées  
+
+#### 🌿 Utilisation de branches
+- Une branche pour mes ajouts : Ekss'-branch
+- Fusion via pull requests pour permettre la revue de code  
+- Branche `origin/main` maintenue propre et stable
+
+#### 📌 Autres éléments pertinents
+- Résolution de conflits lors de merges  
+- Historique vérifié régulièrement pour garder un projet propre  
+- Respect des bonnes pratiques Git (commits fréquents, messages clairs, branches isolées,Wiki, GitHub Projetc)
+
+
+
+
+
 ## Bonus
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
