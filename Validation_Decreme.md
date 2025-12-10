@@ -43,7 +43,7 @@ Principes orienté-objet : définir, instancier et utiliser.
 
 * [speak_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/speak_script.py)
 
-* [expetion](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
+* [excpetion](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 → [Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
@@ -97,7 +97,7 @@ Tests unitaires pertinents.
 ## Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
 
-### 🔧 En pratique
+#### En pratique
 - Développement de fonctionnalités clés : implémentation de 
 * [Gui](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/gui/gui_class.py)
 * [Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
@@ -106,7 +106,7 @@ Tests unitaires pertinents.
 * [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
 * [area_deplacement](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/area_deplacement.py)
 * [speak_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/speak_script.py)
-* [expetion](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
+* [excpetion](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
 
 - Correction de bugs identifiés lors des tests internes  
 
@@ -114,7 +114,7 @@ Tests unitaires pertinents.
 
 - Mise en place de bonnes pratiques (organisation des fichiers, commentaires)
 
-### Dans l’organisation
+#### Dans l’organisation
 - Participation active aux réunions d’équipe et à la définition des priorités  
 - Répartition claire des tâches via GitHub Project  
 - Coordination avec les membres du groupe pour assurer une progression cohérente  
@@ -140,7 +140,7 @@ Format inspiré de *Conventional Commits* :
 #### Autres éléments pertinents
 - Résolution de conflits lors de merges  
 - Historique vérifié régulièrement pour garder un projet propre  
-- Respect des bonnes pratiques Git (commits fréquents, messages clairs, branches isolées,Wiki, GitHub Projetc)
+- Respect des bonnes pratiques Git (commits fréquents, messages clairs, branches isolées,Wiki, GitHub Project)
 
 
 
