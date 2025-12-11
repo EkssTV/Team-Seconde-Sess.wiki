@@ -54,6 +54,17 @@ _**Voici un schéma électrique, quel serait la résistance équivalente de ce c
 
 <img width="1536" height="1024" alt="Circuit électrique 1" src="https://github.com/user-attachments/assets/2d5b097d-3203-4f39-b9f4-40d8694272ce" />
 
++ ─────────┐
+           │
+       ┌───┴───┐
+       │  R1   │
+       └───┬───┘
+           │
+       ┌───┴───┐
+       │  R2   │
+       └───┬───┘
+           │
+- ─────────┘
 
 1) 156.3157 Ohms
 
@@ -108,6 +119,33 @@ _**On augmente la tension dans un circuit composé uniquement d’une résistanc
 
 Réponse correcte : 3
 
+## Question 9
+
+_**Sur un multimètre placé en mode voltmètre, on doit brancher les pointes de test :**_
+
+1) En série dans le circuit
+
+2) En parallèle aux bornes du dipôle à mesurer
+
+3) À l’envers pour éviter d’abîmer l’appareil
+
+4) Sur la masse uniquement
+
+Réponse correcte : 2
+
+## Question 10
+
+_**Dans une alimentation continue (DC), la borne marquée « + » correspond :**_
+
+1) À la masse du système
+
+2) Au potentiel le plus élevé
+
+3) À une tension variable
+
+4) À un courant alternatif
+
+Réponse correcte : 2
 
 ## PROFESSEUR BYTESPEECH
 
