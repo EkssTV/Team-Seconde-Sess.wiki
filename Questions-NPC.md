@@ -739,9 +739,9 @@ console.log(x);
 
 Réponse correcte : 3
 
-PROFESSEUR TUPLEMAN
+## PROFESSEUR TUPLEMAN
 
-## Question 1 
+### Question 1 
 
 _**Quelle commande permet d’extraire des données d’une table ?**_
 
@@ -755,7 +755,7 @@ _**Quelle commande permet d’extraire des données d’une table ?**_
 
 Réponse correcte : 2
 
-## Question 2
+### Question 2
 
 _**Quel outil permet de gérer graphiquement les bases SQL Anywhere 12 ?**_
 
@@ -769,7 +769,7 @@ _**Quel outil permet de gérer graphiquement les bases SQL Anywhere 12 ?**_
 
 Réponse correcte : 1
 
-## Question 3
+### Question 3
 
 _**Laquelle de ces requêtes retourne uniquement les lignes où “age” > 30 ?**_
 
@@ -783,7 +783,7 @@ _**Laquelle de ces requêtes retourne uniquement les lignes où “age” > 30 ?
 
 Réponse correcte : 2
 
-## Question 4
+### Question 4
 
 _**Quel est le rôle d’une clé primaire ?**_
 
@@ -797,7 +797,7 @@ _**Quel est le rôle d’une clé primaire ?**_
 
 Réponse correcte : 2
 
-## Question 5 
+### Question 5 
 
 _**Quelle commande insère une nouvelle ligne dans une table ?**_
 
@@ -811,7 +811,7 @@ _**Quelle commande insère une nouvelle ligne dans une table ?**_
 
 Réponse correcte : 3
 
-## Question 6 
+### Question 6 
 
 _**Dans Sybase Central, quelle action permet de visualiser la structure d’une table (colonnes, types) ?**_
 
@@ -825,7 +825,7 @@ _**Dans Sybase Central, quelle action permet de visualiser la structure d’une 
 
 Réponse correcte : 1
 
-## Question 7
+### Question 7
 
 _**Quelle requête permet de trier les résultats par ordre décroissant ?**_
 
@@ -839,7 +839,7 @@ _**Quelle requête permet de trier les résultats par ordre décroissant ?**_
 
 Réponse correcte : 2
 
-## Question 8 
+### Question 8 
 
 _**Quel fichier contient la base de données SQL Anywhere 12 ?**_
 
@@ -853,7 +853,7 @@ _**Quel fichier contient la base de données SQL Anywhere 12 ?**_
 
 Réponse correcte : 2
 
-## Question 9 
+### Question 9 
 
 _**Comment compter le nombre de lignes dans une table “employee” ?**_
 
@@ -867,7 +867,7 @@ _**Comment compter le nombre de lignes dans une table “employee” ?**_
 
 Réponse correcte : 3
 
-## Question 10 
+### Question 10 
 
 _**Que fait une contrainte FOREIGN KEY ?**_
 
