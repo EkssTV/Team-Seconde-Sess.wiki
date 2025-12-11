@@ -96,11 +96,11 @@ Expliquer votre usage de Git :
 
 ****👤 Boureym0 (#4)****
 
-**Nombre de commits :** _10_
+**Nombre de commits :** _11_
 
-**Additions :**_ 161 lignes ajoutées_
+**Additions :**_ 366lignes ajoutées_
 
-**Suppressions :** _49 lignes supprimées_
+**Suppressions :** 54 lignes supprimées_
 
 **Format de commits :** _Commits simples et fonctionnels_
 
