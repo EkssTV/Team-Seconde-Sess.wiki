@@ -49,9 +49,9 @@ Définir votre propre exception, l’utiliser à bon escient, la lancer et l’a
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
 
-* [expressions régulières]()
+* [expressions régulières](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 * filtres et maps
-* [fonctions lambda]()
+* [fonctions lambda](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 * générateurs (hors property)
 * décorateurs
 → Ajouter trois liens GitHub correspondant.
@@ -62,11 +62,11 @@ Utilisation d’au moins trois fonctionnalités parmi :
 ### 8. Séance 3 — Spécifications et tests unitaires
 Deux spécifications bien rédigées.
 
-[Docstring object_exceptions.py] ()
+[Docstring object_exceptions.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_exceptions.py) (utilisation de l'IA pour la mise en page du README
 
-[README.md de l'objet] ()
+[README.md de l'objet](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/README.md)
 Deux tests unitaires pertinents.
-→ [test_object_scripting]()
+→ [test_object_scripting](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_object_scripting.py)
 
 
 ***
