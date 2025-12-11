@@ -151,7 +151,7 @@ Réponse correcte : 2
 
 ### Question 1 
 
-_**Comment traduit-on "keyboard" en français ?**_
+_**How do you translate "keyboard" in French**_
 
 1) Une souris
 
@@ -165,7 +165,7 @@ Réponse correcte : 2
 
 ### Question 2
 
-_**Quel est le mot anglais pour « logiciel » ?**_
+_**What's the English word for « logiciel » ?**_
 
 1) Hardware
 
@@ -279,7 +279,7 @@ Réponse correcte : 2
 
 ### Question 10 
 
-_**Comment traduit-on “to troubleshoot” ?**_
+_**How do you translate “to troubleshoot” ?**_
 
 1) Programmer
 
