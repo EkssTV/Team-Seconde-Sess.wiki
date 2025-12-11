@@ -217,15 +217,15 @@ J'ai repris qu'une partie des fonctions de tests de ces deux fichiers. Ces fichi
 
 ## Comprendre et participer à l’organisation d’un projet informatique
 
-9. Séance 3 — Participation
+# 9. Séance 3 — Participation
 En pratique
 
 
 Développement de différents packages : 
 
-→ [Package Npc] (https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/npc)
+→ [Package Npc](https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/npc)
 
-→ [Package Questions] (https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/question)
+→ [Package Questions](https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/question)
 
 Développement des différentes pages de tests liées :
 
@@ -248,23 +248,35 @@ Dans l’organisation
 * Suivi des taches et de l'avancement de chacun + Coordination des implémentations mixtes.
 * Etablissement d'une organisation autour de l'avancement nécéssaire du projet.
 
-10. Séance 3 — Git
+# 10. Séance 3 — Git
+
 Format de noms de commits
 Format inspiré de Conventional Commits :
 
-Add … — nouvelle fonctionnalité
-Update … — correction de bug et mise à jour de fichier
-Nombre de commits
-Nombre de commits : 47
-Additions : 1079 lignes ajoutées
-Suppressions : 312 lignes supprimées
+Add — nouvelle fonctionnalité
+
+Update — correction de bug et mise à jour de fichier
+
+**Nombre de commits** : 47
+
+**Additions** : 1079 lignes ajoutées
+
+**Suppressions** : 312 lignes supprimées
+
 Utilisation de branches
-Une branche pour mes ajouts : ¨[Erreur_504_branch] (https://github.com/EkssTV/Team-Seconde-Sess/branches)
+
+Une branche pour mes ajouts : [Erreur_504_branch](https://github.com/EkssTV/Team-Seconde-Sess/branches)
+
 Fusion via pull requests pour permettre la revue de code
+
 Branche origin/main maintenue propre et stable
+
 Autres éléments pertinents
+
 Résolution de conflits lors de merges
+
 Historique vérifié régulièrement pour garder un projet propre
+
 Respect des bonnes pratiques Git (commits fréquents, messages clairs, branches isolées,Wiki, GitHub Project)
 
 ## Bonus
