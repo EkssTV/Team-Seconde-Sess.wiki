@@ -267,17 +267,17 @@ Utilisation de branches
 
 Une branche pour mes ajouts : [Erreur_504_branch](https://github.com/EkssTV/Team-Seconde-Sess/branches)
 
-Fusion via pull requests pour permettre la revue de code
+Fusion via pull request pour permettre la revue de code
 
 Branche origin/main maintenue propre et stable
 
 Autres éléments pertinents
 
-Résolution de conflits lors de merges
+Résolution de problèmes lors des load des fichiers CSV
 
 Historique vérifié régulièrement pour garder un projet propre
 
-Respect des bonnes pratiques Git (commits fréquents, messages clairs, branches isolées,Wiki, GitHub Project)
+Respect des bonnes pratiques Git (commit fréquents branches isolées, Wiki, GitHub Project)
 
 ## Bonus
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
