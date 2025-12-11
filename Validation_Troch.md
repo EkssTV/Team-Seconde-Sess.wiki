@@ -248,6 +248,24 @@ Dans l’organisation
 * Suivi des taches et de l'avancement de chacun + Coordination des implémentations mixtes.
 * Etablissement d'une organisation autour de l'avancement nécéssaire du projet.
 
+10. Séance 3 — Git
+Format de noms de commits
+Format inspiré de Conventional Commits :
+
+Add … — nouvelle fonctionnalité
+Update … — correction de bug et mise à jour de fichier
+Nombre de commits
+Nombre de commits : 47
+Additions : 1079 lignes ajoutées
+Suppressions : 312 lignes supprimées
+Utilisation de branches
+Une branche pour mes ajouts : ¨[Erreur_504_branch] (https://github.com/EkssTV/Team-Seconde-Sess/branches)
+Fusion via pull requests pour permettre la revue de code
+Branche origin/main maintenue propre et stable
+Autres éléments pertinents
+Résolution de conflits lors de merges
+Historique vérifié régulièrement pour garder un projet propre
+Respect des bonnes pratiques Git (commits fréquents, messages clairs, branches isolées,Wiki, GitHub Project)
 
 ## Bonus
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
