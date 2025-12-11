@@ -738,3 +738,145 @@ console.log(x);
 4) null
 
 Réponse correcte : 3
+
+PROFESSEUR TUPLEMAN
+
+## Question 1 
+
+_**Quelle commande permet d’extraire des données d’une table ?**_
+
+1) UPDATE
+
+2) SELECT
+
+3) INSERT
+ 
+2) COMMIT
+
+Réponse correcte : 2
+
+## Question 2
+
+_**Quel outil permet de gérer graphiquement les bases SQL Anywhere 12 ?**_
+
+1) Sybase Central
+
+2) SQL Workbench
+
+3) Oracle Studio
+
+4) Data Manager X
+
+Réponse correcte : 1
+
+## Question 3
+
+_**Laquelle de ces requêtes retourne uniquement les lignes où “age” > 30 ?**_
+
+1) SELECT * FROM personne HAVING age > 30;
+
+2) SELECT * FROM personne WHERE age > 30;
+
+3) SELECT age > 30 FROM personne;
+
+4) FILTER * FROM personne (age > 30);
+
+Réponse correcte : 2
+
+## Question 4
+
+_**Quel est le rôle d’une clé primaire ?**_
+
+1) Augmenter la vitesse de tri
+
+2) Identifier de façon unique chaque ligne
+
+3) Calculer les totaux automatiquement
+
+4) Autoriser plusieurs valeurs NULL
+
+Réponse correcte : 2
+
+## Question 5 
+
+_**Quelle commande insère une nouvelle ligne dans une table ?**_
+
+1) ADD
+
+2) APPEND
+
+3) INSERT INTO
+
+4) NEW ROW
+
+Réponse correcte : 3
+
+## Question 6 
+
+_**Dans Sybase Central, quelle action permet de visualiser la structure d’une table (colonnes, types) ?**_
+
+1) Ouvrir “Properties”
+
+2) Lancer un trigger
+
+3) Exécuter un backup
+
+4) Rafraîchir le serveur
+
+Réponse correcte : 1
+
+## Question 7
+
+_**Quelle requête permet de trier les résultats par ordre décroissant ?**_
+
+1) SELECT * FROM produit SORT DOWN;
+
+2) SELECT * FROM produit ORDER BY prix DESC;
+
+3) SELECT * FROM produit BY prix REVERSE;
+
+4) SELECT * FROM produit ORDER prix DOWN;
+
+Réponse correcte : 2
+
+## Question 8 
+
+_**Quel fichier contient la base de données SQL Anywhere 12 ?**_
+
+1) .sdb
+
+2) .db
+
+3) .sqlite
+
+4).mdb
+
+Réponse correcte : 2
+
+## Question 9 
+
+_**Comment compter le nombre de lignes dans une table “employee” ?**_
+
+1) SELECT COUNT ALL FROM employee;
+
+2) SELECT NUMBER(*) FROM employee;
+
+3) SELECT COUNT(*) FROM employee;
+
+4) LIST employee SIZE;
+
+Réponse correcte : 3
+
+## Question 10 
+
+_**Que fait une contrainte FOREIGN KEY ?**_
+
+1) Elle crée une nouvelle table liée automatiquement
+
+2) Elle garantit qu’une colonne correspond à une valeur existante dans une autre table
+
+3) Elle empêche toute suppression de ligne
+ 
+4) Elle chiffre les données pour la sécurité
+
+Réponse correcte : 2
