@@ -43,8 +43,10 @@ Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
-→ [try]()
-→ [exception]()
+
+→ [try](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
+
+→ [exception](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
 
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
@@ -62,10 +64,12 @@ Utilisation d’au moins trois fonctionnalités parmi :
 ### 8. Séance 3 — Spécifications et tests unitaires
 Deux spécifications bien rédigées.
 
-[Docstring object_exceptions.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_exceptions.py) (utilisation de l'IA pour la mise en page du README
+[Docstring object_exceptions.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_exceptions.py) (utilisation de l'IA pour la mise en page du README)
 
 [README.md de l'objet](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/README.md)
+
 Deux tests unitaires pertinents.
+
 → [test_object_scripting](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_object_scripting.py)
 
 
