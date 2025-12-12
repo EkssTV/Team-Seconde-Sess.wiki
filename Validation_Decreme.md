@@ -1,5 +1,7 @@
 # Validation individuelle
+### 🏗️ UNDER CONSTRUCTION !
 
+Ce wiki n'est pas terminé !
 ***
 
 ## Nom de l’étudiant
