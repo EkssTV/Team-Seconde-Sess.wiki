@@ -880,3 +880,148 @@ _**Que fait une contrainte FOREIGN KEY ?**_
 4) Elle chiffre les données pour la sécurité
 
 Réponse correcte : 2
+
+PROFESSEUR MODULO
+
+## Question 1 
+
+_**Que vaut 𝑖² ?**_
+
+1) 1
+
+2) −1
+
+3) i
+
+4) −i
+
+Réponse correcte : 2
+
+## Question 2
+
+_**Quel est le module du nombre complexe z=3+4i ?**_
+
+1) 7
+
+2) 5
+
+3) SQRT(7)	​
+
+4) 25
+
+Réponse correcte : 2
+
+## Question 3 
+
+_**Quelle est la dérivée de la fonction f(x)=3x² ?**_
+
+1) 3x
+
+2) 6x
+
+3) x³
+
+4) 6
+
+Réponse correcte : 2
+
+## Question 4 
+
+_**Quelle est la dérivée de f(x)= 1/x ?**_
+
+1) 1/x² 
+
+2) -1/x²
+
+3) -1/x
+
+4) ln(x)
+
+Réponse correcte : 2
+
+## Question 5 
+
+_**Quelle est une primitive de f(x)=2x ?**_
+
+1) x² + C
+
+2) 2x² + C
+
+3) x + C
+
+4) 2 + C
+
+Réponse correcte : 1
+
+## Question 6 
+
+_**Quelle est une primitive de f(x)=cos(x) ?**_
+
+1) sin(x)+C
+
+2) −sin(x)+C
+
+3) cos(x)+C
+
+4) tan(x)+C
+
+Réponse correcte : 1
+
+## Question 7 
+
+_**Que vaut sin(90°) ?**_
+ 
+1) 0
+
+2) 1⁡
+
+3) −1
+
+4) 1/2
+	​
+Réponse correcte : 2
+
+## Question 8 
+
+_**Dans un triangle rectangle, le cosinus d’un angle est égal à :**_
+
+1) côté opposé / hypoténuse
+
+2) hypoténuse / côté adjacent
+
+3) côté adjacent / hypoténuse
+
+4) côté opposé / côté adjacent
+
+Réponse correcte : 3
+
+## Question 9
+
+_**Si la proposition “A est vraie” est fausse, que vaut la proposition “NON A” ?**_
+
+1) Vraie
+
+2) Fausse
+
+3) Indéterminée
+
+4) Impossible
+
+Réponse correcte : 1
+
+## Question 10 
+
+_**Je pense à un nombre.**_
+_**Je le multiplie par 3, j’ajoute 6, puis je divise le résultat par 3.**_
+_**J’obtiens 8.**_
+_**Quel est le nombre de départ ?**_
+
+1) 1
+
+2) 2
+
+3) 4
+
+4) 6
+
+Réponse correcte : 2
