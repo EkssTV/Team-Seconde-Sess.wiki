@@ -51,22 +51,17 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 ### 3.2 Carte
 [Lien vers la carte](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Area)
 ### 3.3 Npc
-(Mettre les différents npc)
 
-### 3.4 Object
+### 3.4 Image du jeu
 
-### 3.5 Sketch
-
-### 3.6 Image du jeu
-
-### 3.7 Arborescence
+### 3.5 Arborescence
 [Lien vers l'arborescence](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/TREE.md)
 
 ***
 
 ## 4. Patch Note
 ### 4.1 Beta
-(tjr rien ducoup)
+MVP du 15-12-25 20:39
 
 ***
 
