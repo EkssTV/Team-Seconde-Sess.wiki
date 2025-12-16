@@ -881,7 +881,7 @@ _**Que fait une contrainte FOREIGN KEY ?**_
 
 Réponse correcte : 2
 
-PROFESSEUR MODULO
+## PROFESSEUR MODULO
 
 ## Question 1 
 
@@ -1025,6 +1025,8 @@ _**Quel est le nombre de départ ?**_
 4) 6
 
 Réponse correcte : 2
+
+## PROFESSEUR PORTEUSE
 
 ## Question 1
 
