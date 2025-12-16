@@ -1155,3 +1155,106 @@ _**Un objet connecté (IoT) est :**_
 4) Un modem
 
 Réponse correcte : 2
+
+## PROFESSEUR CACHELINE
+
+### Question 1
+
+_**La mémoire RAM est une mémoire volatile.**_
+
+1) Vrai  
+
+2) Faux  
+
+Réponse correcte : 1
+
+### Question 2
+
+_**Le processeur (CPU) est responsable du stockage permanent des données.**_
+
+1) Vrai  
+
+2) Faux  
+
+Réponse correcte : 2
+
+### Question 3
+
+_**La mémoire ROM contient généralement le programme de démarrage de l’ordinateur (BIOS/UEFI).**_
+
+1) Vrai  
+
+2) Faux  
+
+Réponse correcte : 1
+
+### Question 4
+
+_**Un disque dur (HDD) ou un SSD sert principalement à stocker les données.**_
+
+1) Vrai  
+
+2) Faux  
+
+Réponse correcte : 1
+
+### Question 5
+
+_**Un DVD peut contenir plus de données qu’un CD.**_
+
+1) Vrai  
+
+2) Faux  
+
+Réponse correcte : 1
+
+### Question 6
+
+_**La RAM conserve les informations même lorsque l’ordinateur est éteint.**_
+
+1) Vrai  
+
+2) Faux  
+
+Réponse correcte : 2
+
+### Question 7
+
+_**Une partition est une division logique d’un disque de stockage.**_
+
+1) Vrai  
+
+2) Faux  
+
+Réponse correcte : 1
+
+### Question 8
+
+_**Les premiers ordinateurs personnels étaient plus petits et moins chers que les ordinateurs actuels.**_
+
+1) Vrai  
+
+2) Faux  
+
+Réponse correcte : 2
+
+### Question 9
+
+_**Un même disque dur peut contenir plusieurs partitions.**_
+
+1) Vrai  
+
+2) Faux  
+
+Réponse correcte : 1
+
+### Question 10
+
+_**Les CD, DVD et disquettes sont des supports de stockage optiques.**_
+
+1) Vrai  
+
+2) Faux  
+
+Réponse correcte : 2
+
