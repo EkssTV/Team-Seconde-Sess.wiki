@@ -1025,3 +1025,131 @@ _**Quel est le nombre de départ ?**_
 4) 6
 
 Réponse correcte : 2
+
+## Question 1
+
+_**Quel est un mode de transmission des signaux ?**_
+
+1) Analogique
+
+2) Numérique
+
+3) Série
+
+4) Toutes les réponses ci-dessus
+ 
+Réponse correcte : 4
+
+## Question 2
+
+_**La transmission analogique utilise des signaux continus.**_
+
+1) Vrai
+
+2) Faux
+
+Réponse correcte : 1
+
+## Question 3
+
+_**Quelle modulation fait varier l’amplitude du signal porteur ?**_
+
+1) FM
+
+2) AM
+
+3) PM
+
+4) PCM
+
+Réponse correcte : 2
+
+## Question 4
+
+_**La modulation FM est plus sensible au bruit que la modulation AM.**_
+
+1) Vrai
+
+2) Faux
+
+Réponse correcte : 1
+
+## Question 5
+
+_**Quel est le rôle principal d’un modem ?**_
+
+1) Amplifier un signal
+
+2) Convertir analogique ↔ numérique
+
+3) Stocker des données
+
+4) Crypter les messages
+
+Réponse correcte : 2
+
+## Question 6
+
+_**Qu’est-ce qu’un protocole de communication ?**_
+
+1) Un type de câble
+
+2) Une règle de transmission des données
+
+3) Une modulation
+
+4) Un composant électronique
+
+Réponse correcte : 2
+
+## Question 7
+
+_**Les protocoles servent à assurer une communication correcte entre deux équipements.**_
+
+1) Vrai
+
+2) Faux
+
+Réponse correcte : 2
+
+## Question 8
+
+_**Que signifie la mutualisation des ressources dans un réseau ?**_
+
+1) Chaque utilisateur a une ligne dédiée
+
+2) Les ressources sont partagées entre plusieurs utilisateurs
+
+3) Les données sont cryptées
+
+4) Le signal est amplifié
+
+Réponse correcte : 2
+
+## Question 9
+
+_**Quel type de signal est principalement utilisé dans la téléphonie classique ?**_
+
+1) Signal numérique uniquement
+
+2) Signal analogique uniquement
+
+3) Signal audio
+
+4) Signal vidéo
+
+Réponse correcte : 3
+
+## Question 10
+
+_**Un objet connecté (IoT) est :**_
+
+1) Un ordinateur puissant
+
+2) Un appareil capable de communiquer via un réseau
+
+3) Un serveur Internet
+
+4) Un modem
+
+Réponse correcte : 2
