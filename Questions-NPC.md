@@ -885,7 +885,7 @@ Réponse correcte : 2
 
 ## Question 1 
 
-_**Que vaut 𝑖² ?**_
+_**Que vaut 𝑖 ² ?**_
 
 1) 1
 
