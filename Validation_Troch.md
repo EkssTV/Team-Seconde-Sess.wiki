@@ -37,9 +37,15 @@ Les avez-vous relues, complétées et corrigées ?
 
 → [création class NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_class.py)
 
+→ [question_logger](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_logger.py)
+
 → [scripting_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
 
 → [NPC_CSV](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_data.csv)
+
+→ [npc_logger] (https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_logger.py)
+
+→ [object_logger](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_logger.py)
 
 ### 4. Séance 2 — @property
 @property :permet de créer un **getter** et un **setter** pour contrôler l'accès à un attribut.
@@ -68,31 +74,37 @@ Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
-J'ai créé des exceptions au niveau de la lecture des fichiers CSV:
+
+J'ai créé des exceptions au niveau de la lecture des fichiers CSV, ceux-ci viennent s'inscrire dans un fichier log:
 ```python
-  try:
-        with open(file_path,'r',encoding='utf-8') as file:
+    try:
+        with open(file_path, 'r', encoding='utf-8') as file:
             reader = csv.reader(file, delimiter=';')
-            next(reader)
+            next(reader)  # Ignorer l’en-tête
 
-            for line_number, line in enumerate(reader,start=2):
+            for line_number, line in enumerate(reader, start=2):
                 if len(line) != 4:
-                    print(f"Ligne {line_number} ignorée, format incorrect : {line}")
+                    logger.warning(f"Ligne {line_number} ignorée, format incorrect : {line}")
                     continue
-                question_id = int(line[0])
-                question_text = line[1]
-                answers = line[2].split(',')  # transformer la chaîne en liste
-                correct_answer = int(line[3])
+                try:
 
-                questions = Question(
-                    idQuestion = question_id,
-                    question = question_text,
-                    answers=answers,
-                    correct_answer=correct_answer
-                )
-                dico_questions[question_id] = questions
+                    question_id = int(line[0])
+                    question_text = line[1]
+                    answers = line[2].split(',')
+                    correct_answer = int(line[3])
+
+                    questions = Question(
+                        idQuestion=question_id,
+                        question=question_text,
+                        answers=answers,
+                        correct_answer=correct_answer
+                    )
+                    dico_questions[question_id] = questions
+                    logger.info(f"Question {question_id} chargéé avec success")
+                except Exception as Error:
+                    logger.error(f"Une erreur est survenue lors de la création de la question  à la {line_number}")
     except FileNotFoundError:
-        print(f"Fichier CSV introuvable : {file_path}")
+        logger.error("Fichier CSV introuvable : {file_path}")
 ```
 
 → [question_scripting](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
@@ -104,7 +116,7 @@ J'ai créé des exceptions au niveau de la lecture des fichiers CSV:
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
 
-* expressions régulières
+
 * filtres et maps
 * fonctions lambda 
 changer l'ordre des propositions de réponses.
@@ -112,6 +124,9 @@ changer l'ordre des propositions de réponses.
  self.answers.sort(key=lambda x: random.random())
 
 ```
+
+* expressions régulières
+
 → [Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
 
 ```python
@@ -261,11 +276,11 @@ Add — nouvelle fonctionnalité
 
 Update — correction de bug et mise à jour de fichier
 
-**Nombre de commits** : 47
+**Nombre de commits** : 56
 
-**Additions** : 1079 lignes ajoutées
+**Additions** : 1308 lignes ajoutées
 
-**Suppressions** : 312 lignes supprimées
+**Suppressions** : 457 lignes supprimées
 
 Utilisation de branches
 
@@ -295,11 +310,13 @@ Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 Exemples supplémentaires possibles :
 * Application communiquant via des sockets
 * Application exploitant une base de données
+  Lors de l'avancement du projet nous y avons pensés mais trop tard (entre la séance 3 et 4) Nous avons donc préféré rester avec les CSV.
 * Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
 * Programmation concurrente
 * Packaging complet d’une application (exécutable autonome)
-* Mise en place d’un système de logs adéquat
-* Workflow collaboratif Git (branches parallèles)
+* **Mise en place d’un système de logs adéquat**
+
+* **Workflow collaboratif Git (branches parallèles)**
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
 * Script automatisant des tâches système
