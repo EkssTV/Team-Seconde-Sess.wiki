@@ -33,6 +33,8 @@ Principes orienté-objet : définir, instancier et utiliser.
 
 [Définition de la class area](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
 [Instanciation des objets](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
+[Définition de la class ConsoleGui](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
+[Implémentation dans la class Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
 
 
 ### 4. Séance 2 — @property
@@ -89,11 +91,21 @@ en pratique
 * Implémentation de fonctionnalités : 
 > [tout le package Area](https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/area)
 
+> [Implémentation de la fonctionnalité de rencontre de npc LOOK et TALK](https://github.com/EkssTV/Team-Seconde-Sess/blob/86edcff02de5e7ea055063c9cdbd24e0c6f02e21/game/scripts/area_deplacement.py#L73)
+
+> [Implémentation de la gestion de dialogue](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/speak_script.py)
+
+> [Participation à l'évolution du moteur de jeu](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
+
 > Correction des fautes d'orthographes du projet
 
 > [Correction du projet en implémentant la possibilité de jouer l'application en console](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
 
-dans l’organisation
+* dans l’organisation
+
+> Participation au fil rouge du jeu
+
+> Réflexion autour du moteur de jeu
 
 > Participation active aux réunions d’équipe et à la définition des priorités
 
@@ -107,11 +119,11 @@ Apport ciblé sur des fonctionnalités spécifiques
 > Respect des conventions, avec des messages clairs. Avec des erreurs (pas dans la bonne branche, push sans changer le commentaire)
 
 * nombre de commits
-> Nombre de commits : 18
+> Nombre de commits : 24
 
-> Additions : 654 lignes ajoutées
+> Additions : 1138 lignes ajoutées
 
-> Suppressions : 108 lignes supprimées
+> Suppressions : 450 lignes supprimées
 
 * utilisation de branches
 > une branche pour les ajouts grégory ly
@@ -124,6 +136,8 @@ Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
 * Quantité de travail exceptionnelle
 * Qualité du travail remarquable
+> [Création d'un faux GUI qui joue le jeu en console](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
+> [Moteur de jeu](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
 * Concepts avancés bien utilisés
 * Réalisation particulièrement intéressante → ajouter lien GitHub
 * Explications claires et structurées
