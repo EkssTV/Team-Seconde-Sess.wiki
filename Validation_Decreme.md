@@ -24,8 +24,9 @@ Partie rédigée :
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
+[GUI + PLAYER + COMMAND_SCRIPT_MAGNAGER + LOADING_SAVES + SAVED_PLAYER + AREA_DEPLACEMENT + SPEAK_SCRIPT + FIGHT_SCRIPT +]
 - [UML fait avec PlantUML](https://github.com/EkssTV/Team-Seconde-Sess/wiki/UML-%E2%80%90-Fini-%E2%80%90)
-Nous avons tous collaborés ensemble lors de réunion discord pour le faire ensemble ! 
+
 
 ***
 
