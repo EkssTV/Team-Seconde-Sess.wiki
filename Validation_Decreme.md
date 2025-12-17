@@ -130,9 +130,9 @@ Format inspiré de *Conventional Commits* :
 
 
 #### Nombre de commits
-- **Nombre de commits** : 65  
-- **Additions** : 2578 lignes ajoutées  
-- **Suppressions** : 1117 lignes supprimées  
+- **Nombre de commits** : 73  
+- **Additions** : 2995 lignes ajoutées  
+- **Suppressions** : 1413 lignes supprimées  
 
 #### Utilisation de branches
 - Une branche pour mes ajouts : Ekss'-branch
