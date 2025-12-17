@@ -111,6 +111,7 @@ Tests unitaires pertinents.
 > * [area_deplacement](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/area_deplacement.py)
 > * [speak_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/speak_script.py)
 > * [exception](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
+> * [fight_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/fight_script.py)
 
 - Correction de bugs identifiés lors des tests internes  
 
