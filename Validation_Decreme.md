@@ -17,8 +17,8 @@ Partie rédigée :
 [Présentation du client](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#pr%C3%A9sentation-du-client)
 [Objectifs du client](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#objectifs-du-client)
 [Présentation du projet](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#pr%C3%A9sentation-du-projet)
-[Périmètre et limite](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#p%C3%A9rim%C3%A8tre-et-limites)
-[Fonctionnalité attendues](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#fonctionnalit%C3%A9s-attendues)
+[Périmètre et limites](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#p%C3%A9rim%C3%A8tre-et-limites)
+[Fonctionnalités attendues](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#fonctionnalit%C3%A9s-attendues)
 
 ***
 
@@ -32,7 +32,7 @@ Partie rédigée :
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
-Principes orienté-objet : définir, instancier et utiliser.
+Principes orientés-objet : définir, instancier et utiliser.
 → Ajouter le lien GitHub correspondant.
 #### Code écrit :
 
@@ -52,7 +52,7 @@ Principes orienté-objet : définir, instancier et utiliser.
 
 * [fight_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/fight_script.py)
 
-* [exception](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
+* [Exception](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 → [Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
@@ -87,7 +87,7 @@ Spécifications bien rédigées.
 * [README AREA DEPLACEMENT](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_area_deplacement.md)
 * [README COMMAND SCRIPT MAGNAGER](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_command_script_magnager.md)
 * [README LOADING SAVES](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_loading_saves.md)
-* [README SAVED PALAYER](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_saved_player.md)
+* [README SAVED PALYER](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_saved_player.md)
 
 Tests unitaires pertinents.
 
@@ -111,7 +111,7 @@ Tests unitaires pertinents.
 > * [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
 > * [area_deplacement](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/area_deplacement.py)
 > * [speak_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/speak_script.py)
-> * [exception](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
+> * [Exception](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
 > * [fight_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/fight_script.py)
 
 - Correction de bugs identifiés lors des tests internes  
@@ -156,7 +156,7 @@ Format inspiré de *Conventional Commits* :
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
 * Quantité de travail exceptionnelle
-> Cela est à vous de juger mais je trouve que ça l'est vis à vis du temps que j'ai passé a contribuer à ce projet
+> Cela est à vous de juger mais je trouve que ça l'est vis-à-vis du temps que j'ai passé a contribuer à ce projet
 * Qualité du travail remarquable
 > Cela est toujours à vous de juger mais je trouve que ça l'est
 * Concepts avancés bien utilisés
@@ -174,7 +174,7 @@ Exemples supplémentaires possibles :
 * Packaging complet d’une application (exécutable autonome)
 * Mise en place d’un système de logs adéquat (historique fin de home
 * Workflow collaboratif Git (branches parallèles)
-> Chaqu'un a sa branche pour ne pas travailler sur la branche principale et certaines branches pour des grosses fonctionnalités.
+> Chacun a sa branche pour ne pas travailler sur la branche principale et certaines branches pour des grosses fonctionnalités.
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
 * Script automatisant des tâches système => [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
