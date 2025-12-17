@@ -35,7 +35,7 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 
 ## 2. Analyse et conception
 ### 2.1 Diagrammes de classes
-[GUI + PLAYER + COMMAND_SCRIPT_MAGNAGER + LOADING_SAVES + SAVED_PLAYER + AREA_DEPLACEMENT + SPEAK_SCRIPT + FIGHT_SCRIPT +]
+
 - [UML fait avec PlantUML](https://github.com/EkssTV/Team-Seconde-Sess/wiki/UML-%E2%80%90-Fini-%E2%80%90)
 
 ### 2.2 EPIC / User stories
@@ -46,23 +46,25 @@ Fournir le texte de la conversation réalisée avec le chatbot !
 ***
 
 ## 3. Ephec Quest
-### 3.1 Context
-(Contexte de l'histoire)
-
-### 3.2 Carte
+### 3.1 Carte
 [Lien vers la carte](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Area)
-### 3.3 Npc
+### 3.2 Npc
+[Lien vers les NPCs](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Npcs)
+### 3.3 Image du jeu
+<img width="360" height="225" alt="Capture d&#39;écran 2025-12-17 232553" src="https://github.com/user-attachments/assets/823814a9-7b23-4d56-bdc7-0400d381706a" />
+<img width="360" height="225" alt="Capture d&#39;écran 2025-12-17 232412" src="https://github.com/user-attachments/assets/7a6f98d6-b40b-43d9-8ca0-d68129d82e9c" />
+<img width="360" height="225" alt="zqdqd" src="https://github.com/user-attachments/assets/413bffed-6389-4151-9df6-c64c874a570b" />
 
-### 3.4 Image du jeu
+### 3.4 Arborescence
 
-### 3.5 Arborescence
+
 [Lien vers l'arborescence](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/TREE.md)
 
 ***
 
 ## 4. Patch Note
 ### 4.1 Beta
-MVP du 15-12-25 20:39
+MVP du 17-12-25 23:20
 
 ***
 
