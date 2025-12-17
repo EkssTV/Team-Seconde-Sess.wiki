@@ -20,9 +20,8 @@ Les avez-vous relues, complétées et corrigées ?
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
-À quelles parties du diagramme de classes avez-vous collaboré ?
-(Contenu et qualité suffisants.)
-[]
+- [UML fait avec PlantUML](https://github.com/EkssTV/Team-Seconde-Sess/wiki/UML-%E2%80%90-Fini-%E2%80%90)
+Nous avons tous collaborés ensemble lors de réunion discord pour le faire ensemble ! 
 
 ***
 
