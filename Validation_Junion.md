@@ -25,7 +25,8 @@ Tout relu
 ### 2. Séance 1 — Diagramme UML
 À quelles parties du diagramme de classes avez-vous collaboré ?
 Object + Object scripting
-https://github.com/EkssTV/Team-Seconde-Sess/wiki/UML
+- [UML fait avec PlantUML](https://github.com/EkssTV/Team-Seconde-Sess/wiki/UML-%E2%80%90-Fini-%E2%80%90)
+Nous avons tous collaborés ensemble lors de réunion discord pour le faire ensemble ! 
 ***
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
