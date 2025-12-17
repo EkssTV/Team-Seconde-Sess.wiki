@@ -13,8 +13,12 @@ HE202579
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 Quelles parties du cahier des charges avez-vous rédigées ?
-Les avez-vous relues, complétées et corrigées ?
-(Contenu et qualité suffisants.)
+Partie rédigée : 
+[Présentation du client](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#pr%C3%A9sentation-du-client)
+[Objectifs du client](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#objectifs-du-client)
+[Présentation du projet](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#pr%C3%A9sentation-du-projet)
+[Périmètre et limite](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#p%C3%A9rim%C3%A8tre-et-limites)
+[Fonctionnalité attendues](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#fonctionnalit%C3%A9s-attendues)
 
 ***
 
@@ -45,6 +49,8 @@ Principes orienté-objet : définir, instancier et utiliser.
 
 * [speak_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/speak_script.py)
 
+* [fight_script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/fight_script.py)
+
 * [exception](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/exeption_saved_player.py)
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
@@ -65,11 +71,7 @@ Utilisation d’au moins trois fonctionnalités parmi :
 
 * expressions régulières => [Regex](https://github.com/EkssTV/Team-Seconde-Sess/blob/4670ca5a4f6f4171e75ecfbff3f6330ae7ed82a7/game/scripts/area_deplacement.py#L47)
 
-* filtres et maps
-
 * fonctions lambda => [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
-
-* générateurs (hors property)
 
 * décorateurs => [Ligne 104 et 114](https://github.com/EkssTV/Team-Seconde-Sess/blob/4375efbe2ed6ea865bd431f1db790a0ef6c71398/game/player/player_class.py#L104)
 
@@ -152,11 +154,16 @@ Format inspiré de *Conventional Commits* :
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
 * Quantité de travail exceptionnelle
+> Cela est à vous de juger mais je trouve que ça l'est vis à vis du temps que j'ai passé a contribuer à ce projet
 * Qualité du travail remarquable
+> Cela est toujours à vous de juger mais je trouve que ça l'est
 * Concepts avancés bien utilisés
-* Réalisation particulièrement intéressante → ajouter lien GitHub
+* Réalisation particulièrement intéressante →  [Command_handler](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
+
 * Explications claires et structurées
+> Cela est toujours à vous de juger mais je trouve que ça l'est avec les READsME ! 
 * Description sous forme de User Story 
+> C'est fait je pense bien !
 Exemples supplémentaires possibles :
 * Application communiquant via des sockets
 * Application exploitant une base de données
@@ -164,8 +171,10 @@ Exemples supplémentaires possibles :
 * Programmation concurrente
 * Packaging complet d’une application (exécutable autonome)
 * Mise en place d’un système de logs adéquat (historique fin de home
-* Workflow collaboratif Git (branches parallèles) oui 3 branches (copy, alpha,...)
+* Workflow collaboratif Git (branches parallèles)
+> Chaqu'un a sa branche pour ne pas travailler sur la branche principale et certaines branches pour des grosses fonctionnalités.
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
 * Script automatisant des tâches système => [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
+> C'est un exemple mais tout les Areas,Npcs,Objects,Questions,... Ils sont gérés automatiquement
 * ...
