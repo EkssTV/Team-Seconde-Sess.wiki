@@ -162,7 +162,6 @@ Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 > Cela est toujours à vous de juger mais je trouve que ça l'est avec les READsME ! 
 * Description sous forme de User Story 
 > C'est fait je pense bien !
-Exemples supplémentaires possibles :
 * Application communiquant via des sockets
 * Application exploitant une base de données
 * Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
