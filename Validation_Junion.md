@@ -27,7 +27,7 @@ Object + Object scripting
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
-→ [définir](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
+→ [définir](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 → [instancier](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
 
 
