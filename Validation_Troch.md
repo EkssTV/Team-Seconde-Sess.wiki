@@ -70,6 +70,54 @@ Les avez-vous relues, complétées et corrigées ?
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 
 → [scripting_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_scripting.py)
+```python
+ try:
+        with open(file_path,'r',encoding='utf-8') as file:
+            reader =  csv.reader(file, delimiter=';')
+            """Skip du header"""
+            next(reader)
+
+            """itérer sur chaque ligne du CSV, sert au debut si erreur de data dans le fichier"""
+            for line_number, line in enumerate(reader, start=2):
+                if len(line) != 6:
+                    logger.warning(f"Ligne {line_number} ignorée, format incorrect : {line}")
+                    continue
+
+                idQuestion = []
+                """Creer la liste des Questions. On split sur les ','"""
+                if len(line[3]) == 1 :
+                    idQuestion = [line[3]]
+                else :
+                    for x in line[3].split(','):
+                        try:
+                            x = x.strip()
+                            x = int(x)
+                            idQuestion.append(x)
+                        except ValueError:
+                            logger.error(f"ligne {line_number}, idQuestion {x} invalide")
+
+                try:
+                    npc = Npc(
+                        id = line[0],
+                        name = line[1],
+                        description=line[2],
+                        idQuestion=idQuestion,
+                        role =line[4],
+                        badge=int(line[5])
+                    )
+
+
+                    dico_npc[line[0]] = npc
+                    logger.info(f'NPC [{npc.id}]{npc.name} à été créé avec succes')
+                except InvalidNpcException as Invalid:
+                    logger.error(f"la ligne {line_number} : Le NPC {Invalid} est incorrect")
+    #Gestion des erreurs de fichiers introuvable --> fichier log
+    except FileNotFoundError:
+        logger.error(f"Fichier CSV introuvable : {file_path}")
+
+    return dico_npc
+
+```
 
 → [Scripting_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_scripting.py)
 
@@ -123,9 +171,14 @@ Utilisation d’au moins trois fonctionnalités parmi :
 * fonctions lambda 
 changer l'ordre des propositions de réponses.
 ```python
- self.answers.sort(key=lambda x: random.random())
+  def ask(self):
+        """ Affiche la question et mélange les réponses. """
 
+        good_answer_index = self.answers[self.correct_answer]           # On sauvegarde l'index de la bonne réponse avant le shuffle
+        self.answers.sort(key=lambda x: random.random())
+        self.correct_answer = self.answers.index(good_answer_index)
 ```
+→ [Class_question](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_class.py)
 
 * expressions régulières
 
@@ -256,14 +309,16 @@ Développement des différentes pages de tests liées :
 → [test_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_NPC.py)
 
 
-ces packages comprennent des class, des fichiers scriptings aninsi que des fichiers README.
+ces packages comprennent des class, des fichiers scripting aninsi que des fichiers README.
 
 Correction de bugs identifiés lors de le l'implémentation de ce packages dans le main.
 
-Mise en place de systemes de log dans les packages NPC, Questions & objets.
+Mise en place d'un systeme de log dans les packages NPC, Questions & objets.
 [Questions_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_logger.py)
 [NPC_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_logger.py)
 [Object_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_logger.py)
+
+Ils vont générer un dossier LOGS dans lequel chaque script aura son propre fichier.log
 
 
 
@@ -277,7 +332,7 @@ Dans l’organisation
 
 * Rédaction et planification de réunion.
 * Suivi des taches et de l'avancement de chacun + Coordination des implémentations mixtes.
-* Etablissement d'une organisation autour de l'avancement nécéssaire du projet.
+* Etablissement d'une organisation autour de l'avancement nécessaire du projet.
 
 # 10. Séance 3 — Git
 
@@ -287,6 +342,7 @@ Format inspiré de Conventional Commits :
 Add — nouvelle fonctionnalité
 
 Update — correction de bug et mise à jour de fichier
+
 
 **Nombre de commits** : 56
 
@@ -300,11 +356,11 @@ Une branche pour mes ajouts : [Erreur_504_branch](https://github.com/EkssTV/Team
 
 Fusion via pull request pour permettre la revue de code
 
-Branche origin/main maintenue propre et stable
+Branche origine/main maintenue propre et stable
 
 Autres éléments pertinents
 
-Résolution de problèmes lors des load des fichiers CSV
+Résolution de problèmes lors des chargements des fichiers CSV
 
 Historique vérifié régulièrement pour garder un projet propre
 
@@ -314,27 +370,104 @@ Respect des bonnes pratiques Git (commit fréquents branches isolées, Wiki, Git
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
 * Quantité de travail exceptionnelle
+`Nous avons fait un projet conséquent. Nous avons, je pense, vu un peu trop grand dés le départ. Mais nous y sommes arrivés! Nous avons créé un véritable jeu. Un début, un avancement complet, avec un systeme de sauvegarde, d'objets et même une fin !
+Je pense que nous y avons tous passés des soirées / week-end. Difficile de quantifier le temps passé, mais nous avons commencé dés le congé de Toussaint et nous y avons tous travaillé entre une demi et une journée par semaine dessus.`
+
 * Qualité du travail remarquable
+`Le travail reprend une méthodologie assez proche de la réalité. 
+Les scripts ont été pour la plus part optimisés, et j'ai pris pas mal de plaisir a implémenter des nouveautés au fur et a mesure de l'avancement de l'apprentissage qu'on faisait lors du cours théorique.`
+
+
 * Concepts avancés bien utilisés
+
+
 * Réalisation particulièrement intéressante
-Le système de log est vraiment très intéressant. De manière générale, l'ensemble du projet a été pensé
+
+
+`Le système de log est vraiment très intéressant, j'y ai passé pas mal de temps étant donné qu'on avait implémenter des exceptions, j'ai capté certaines de ces exceptions afin de les enregistrer dans un fichier a part.
+exemple d'exceptions : `
+```python
+    try:
+        with open(file_path, 'r', encoding='utf-8') as file:
+            reader = csv.reader(file, delimiter=';')
+            next(reader)  # Ignorer l’en-tête
+
+            for line_number, line in enumerate(reader, start=2):
+                if len(line) != 4:
+                    logger.warning(f"Ligne {line_number} ignorée, format incorrect : {line}")
+                    continue
+                try:
+
+                    question_id = int(line[0])
+                    question_text = line[1]
+                    answers = line[2].split(',')
+                    correct_answer = int(line[3])
+
+                    questions = Question(
+                        idQuestion=question_id,
+                        question=question_text,
+                        answers=answers,
+                        correct_answer=correct_answer
+                    )
+                    dico_questions[question_id] = questions
+                    logger.info(f"Question {question_id} chargéé avec success")
+                except Exception as Error:
+                    logger.error(f"Une erreur est survenue lors de la création de la question  à la {line_number}")
+    except FileNotFoundError:
+        logger.error("Fichier CSV introuvable : {file_path}")
+
+    return dico_questions
+```
+`et le script qui permet cela : `
+
+```python
+import os
+import logging
+
+LOG_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))),'logs')
+os.makedirs(LOG_DIR,exist_ok=True)
+
+logger = logging.getLogger('QUESTION')
+logger.setLevel(logging.DEBUG)
+
+formatter = logging.Formatter('%(asctime)s [%(levelname)s] [%(name)s] %(message)s')
+
+debug_handler = logging.FileHandler(os.path.join(LOG_DIR,"Question_debug.log"),encoding='utf-8')
+debug_handler.setLevel(logging.DEBUG)
+debug_handler.setFormatter(formatter)
+
+logger.addHandler(debug_handler)
+
+
+```
+[Package_questions](https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/question)
+
+
+
+` De manière générale, l'ensemble du projet a été bien pensé`
+
 → [Package Npc](https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/npc)
+
 * Explications claires et structurées
 * Description sous forme de User Story
 Exemples supplémentaires possibles :
 * Application communiquant via des sockets
 * Application exploitant une base de données
-  Lors de l'avancement du projet nous y avons pensés mais trop tard (entre la séance 3 et 4) Nous avons donc préféré rester avec les CSV.
+  `Lors de l'avancement du projet nous y avons pensés mais trop tard (entre la séance 3 et 4) Nous avons donc préféré rester avec les CSV.`
 * Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
 * Programmation concurrente
 * Packaging complet d’une application (exécutable autonome)
 * **Mise en place d’un système de logs adéquat**
-Mise en place de systemes de log dans les packages NPC, Questions & objets.
+`Mise en place d'un système de log dans les packages NPC, Questions & objets.`
+
 [Questions_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_logger.py)
+
 [NPC_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_logger.py)
+
 [Object_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_logger.py)
+
 * **Workflow collaboratif Git (branches parallèles)**
-j'ai utilisé ma propre branche.
+`j'ai utilisé ma propre branche.`
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
 * Script automatisant des tâches système
