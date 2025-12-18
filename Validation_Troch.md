@@ -306,7 +306,9 @@ Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 * Quantité de travail exceptionnelle
 * Qualité du travail remarquable
 * Concepts avancés bien utilisés
-* Réalisation particulièrement intéressante → ajouter lien GitHub
+* Réalisation particulièrement intéressante
+Le système de log est vraiment très intéressant. De manière générale, l'ensemble du projet a été pensé
+→ [Package Npc](https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/npc)
 * Explications claires et structurées
 * Description sous forme de User Story
 Exemples supplémentaires possibles :
@@ -317,8 +319,12 @@ Exemples supplémentaires possibles :
 * Programmation concurrente
 * Packaging complet d’une application (exécutable autonome)
 * **Mise en place d’un système de logs adéquat**
-
+Mise en place de systemes de log dans les packages NPC, Questions & objets.
+[Questions_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_logger.py)
+[NPC_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_logger.py)
+[Object_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_logger.py)
 * **Workflow collaboratif Git (branches parallèles)**
+j'ai utilisé ma propre branche.
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
 * Script automatisant des tâches système
