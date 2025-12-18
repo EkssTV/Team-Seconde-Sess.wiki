@@ -29,7 +29,8 @@ Object + Object scripting
 Principes orienté-objet : définir, instancier et utiliser.
 → [définir](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 → [instancier](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
-[utiliser] (https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
+
+[utiliser](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
 
 
 ### 4. Séance 2 — @property
