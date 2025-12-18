@@ -137,4 +137,7 @@ Chacun a sa branche pour ne pas travailler sur la branche principale et certaine
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
 * Script automatisant des tâches système
+
+C'est un exemple mais tout les Areas,Npcs,Objects,Questions,... Ils sont gérés automatiquement
+
 * ...
