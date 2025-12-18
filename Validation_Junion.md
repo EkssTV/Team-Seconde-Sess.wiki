@@ -33,7 +33,8 @@ Principes orienté-objet : définir, instancier et utiliser.
 
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
-→ [Ajouter le lien GitHub correspondant.](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
+→ [Getter .](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
+[Setter](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 
 ### 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
@@ -53,7 +54,8 @@ Utilisation d’au moins trois fonctionnalités parmi :
 * filtres et maps
 * [fonctions lambda](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 * générateurs (hors property)
-* décorateurs
+* [décorateurs](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
+
 → Ajouter trois liens GitHub correspondant.
 
 ***
