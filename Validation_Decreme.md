@@ -83,7 +83,7 @@ Spécifications bien rédigées.
 * [README AREA DEPLACEMENT](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_area_deplacement.md)
 * [README COMMAND SCRIPT MAGNAGER](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_command_script_magnager.md)
 * [README LOADING SAVES](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_loading_saves.md)
-* [README SAVED PALYER](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_saved_player.md)
+* [README SAVED PLAYER](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/README_saved_player.md)
 
 Tests unitaires pertinents.
 
