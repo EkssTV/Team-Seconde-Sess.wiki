@@ -131,6 +131,9 @@ Exemples supplémentaires possibles :
 * Packaging complet d’une application (exécutable autonome)
 * Mise en place d’un système de logs adéquat
 * Workflow collaboratif Git (branches parallèles)
+
+Chacun a sa branche pour ne pas travailler sur la branche principale et certaines branches pour des grosses fonctionnalités
+
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
 * Script automatisant des tâches système
