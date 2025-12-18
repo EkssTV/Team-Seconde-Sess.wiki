@@ -255,9 +255,19 @@ Développement des différentes pages de tests liées :
 
 → [test_NPC](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_NPC.py)
 
+
 ces packages comprennent des class, des fichiers scriptings aninsi que des fichiers README.
 
 Correction de bugs identifiés lors de le l'implémentation de ce packages dans le main.
+
+Mise en place de systemes de log dans les packages NPC, Questions & objets.
+[Questions_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_logger.py)
+[NPC_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/npc/npc_logger.py)
+[Object_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_logger.py)
+
+
+
+
 
 Amélioration de ma structure du code pour le rendre plus lisible et maintenable
 
