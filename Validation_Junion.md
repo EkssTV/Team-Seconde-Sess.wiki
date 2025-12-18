@@ -70,6 +70,8 @@ Deux tests unitaires pertinents.
 
 → [test_object_scripting](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_object_scripting.py)
 
+[test_player (2 dernières fonctions de test)](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_player.py)
+
 
 ***
 
