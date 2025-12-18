@@ -1,8 +1,4 @@
 # Infos
-### 🏗️ UNDER CONSTRUCTION !
-
-Ce wiki n'est pas terminé !
-
 ## Membres du groupe
 * Étudiant 1 — Decrème Matthieu (Ekss)
 * Étudiant 2 — Ly Grégory (GraindeRiz)
