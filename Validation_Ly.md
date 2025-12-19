@@ -141,25 +141,31 @@ Apport ciblé sur des fonctionnalités spécifiques
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
 * Quantité de travail exceptionnelle
+
 `Nous avons tous participés à ce projet et avons passé de nombreuses heures dessus. Nous avons été un peu trop ambitieux et n'avions pas la logique de programmation pour un jeu. Au final on s'en est bien sorti même si le produit ne ressemble pas à ce qu'un vrai jeu aurais pu être`
 * Qualité du travail remarquable
+
 > [Création d'un faux GUI qui joue le jeu en console](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
+
 `Malgré le fait que nous n'avions jamais appris à avoir la logique de programmation pour un jeu(comment fonctionne un jeu?), nous avons réussi à trouver la logique du moteur de jeu (entre autre grâce à Matthieu). Ce fut compliqué de suivre la cadence de Matthieu mais nous avons réussi au final à nous y adapter.`
-> [Moteur de jeu](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
+
 * Concepts avancés bien utilisés
 * Réalisation particulièrement intéressante → ajouter lien GitHub
 * Explications claires et structurées
+
 `Les docstring et pre et post sur mes codes + un fichier readme non standadisé.`
 * Description sous forme de User Story
 Exemples supplémentaires possibles :
 * Application communiquant via des sockets
 * Application exploitant une base de données
+
 `Pas de base de données à proprement dit mais la gestion de fichier CSV. L'utilisation d'une base de donnée aurait pu être meilleure mais nous n'y avons pensé que trop tard.`
 * Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
 * Programmation concurrente
 * Packaging complet d’une application (exécutable autonome)
 * Mise en place d’un système de logs adéquat
 * Workflow collaboratif Git (branches parallèles)
+
 `J'ai utilisé ma branche personnelle ainsi qu'une branche console pour l'ajout du jeu en console.`
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
