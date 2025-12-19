@@ -9,7 +9,7 @@ Junion, Benjamin
 ### 1. Séance 1 — Cahier des charges
 Quelles parties du cahier des charges avez-vous rédigées ?
 
-https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#crit%C3%A8res-de-validation--acceptation
+[Chier de charge](https://github.com/EkssTV/Team-Seconde-Sess/wiki/Cahier-des-Charges#crit%C3%A8res-de-validation--acceptation)
 
 Les avez-vous relues, complétées et corrigées ?
 
@@ -27,7 +27,7 @@ Object + Object scripting
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 ### 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
-→ [définir](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
+→ [définir ligne 14](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 → [instancier](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
 
 [utiliser](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
@@ -35,28 +35,28 @@ Principes orienté-objet : définir, instancier et utiliser.
 
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
-→ [Getter .](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
-[Setter](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
+→ [Getter ligne 22](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
+[Setter ligne 32](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 
 ### 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
-→ [Ajouter le lien GitHub correspondant.](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
+→ [OBject ligne 37 par exemple](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
 
-→ [try](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
+→ [try ligne 22](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
 
-→ [exception](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
+→ [exception ligne 42](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_scripting.py)
 
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
 
-* [expressions régulières](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
+* [expressions régulières ligne 16](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 * filtres et maps
-* [fonctions lambda](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
+* [fonctions lambda ligne 16](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 * générateurs (hors property)
-* [décorateurs](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
+* [décorateurs ](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_class.py)
 
 → Ajouter trois liens GitHub correspondant.
 
@@ -66,7 +66,7 @@ Utilisation d’au moins trois fonctionnalités parmi :
 ### 8. Séance 3 — Spécifications et tests unitaires
 Deux spécifications bien rédigées.
 
-[Docstring object_exceptions.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_exceptions.py) (utilisation de l'IA pour la mise en page du README)
+[Docstring object_exceptions.py ligne 1-31](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/object_exceptions.py) (utilisation de l'IA pour la mise en page du README)
 
 [README.md de l'objet](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/object/README.md)
 
@@ -74,7 +74,7 @@ Deux tests unitaires pertinents.
 
 → [test_object_scripting](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_object_scripting.py)
 
-[test_player (2 dernières fonctions de test)](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_player.py)
+[test_player (2 dernières fonctions de test a partir de ligne 94)](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_player.py)
 
 
 ***
