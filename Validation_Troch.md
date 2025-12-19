@@ -1,6 +1,4 @@
-### 🏗️ UNDER CONSTRUCTION !
 
-Ce wiki n'est pas terminé !
 
 # Validation individuelle
 
