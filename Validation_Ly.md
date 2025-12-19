@@ -28,24 +28,32 @@ Principes orienté-objet : définir, instancier et utiliser.
 
 →[Définition de la class area](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
 
-→[Instanciation des objets](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
+→[Instanciation des areas](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
 
 →[Définition de la class ConsoleGui](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
 
 →[Implémentation dans la class Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
+
+→[Début code et logique de speak script](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/speak_script.py)
 
 
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 → Ajouter le lien GitHub correspondant.
 
-[Définition de la class area --> utilisation de property](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
+[Définition de la class area getter et setter --> utilisation de property](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
 
 ### 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 → Ajouter le lien GitHub correspondant.
 
 [Instanciation des objets --> Utilisation de dictionnaires,listes](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
+
+[Utilisation du dictionnaire people](https://github.com/EkssTV/Team-Seconde-Sess/blob/d5ea2193232099cdc904ad21c08340cc7ac0a9ff/game/scripts/area_deplacement.py#L82)
+[Ici également](https://github.com/EkssTV/Team-Seconde-Sess/blob/d5ea2193232099cdc904ad21c08340cc7ac0a9ff/game/scripts/area_deplacement.py#L38)
+
+[Utilisation du dictionnaire world](https://github.com/EkssTV/Team-Seconde-Sess/blob/d5ea2193232099cdc904ad21c08340cc7ac0a9ff/game/scripts/area_deplacement.py#L89)
+[Ici également](https://github.com/EkssTV/Team-Seconde-Sess/blob/d5ea2193232099cdc904ad21c08340cc7ac0a9ff/game/scripts/area_deplacement.py#L36)
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
@@ -72,10 +80,10 @@ Utilisation d’au moins trois fonctionnalités parmi :
 
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
-* [Première spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/main.py)
-* [Deuxième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
-* [Troisième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
-* [Quatrième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/exceptions.py)
+* [Première spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/d5ea2193232099cdc904ad21c08340cc7ac0a9ff/main.py#L1)
+* [Deuxième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/d5ea2193232099cdc904ad21c08340cc7ac0a9ff/console_main.py#L5)
+* [Troisième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/d5ea2193232099cdc904ad21c08340cc7ac0a9ff/game/area/area_class.py#L1)
+* [Quatrième spécification bien rédigée](https://github.com/EkssTV/Team-Seconde-Sess/blob/d5ea2193232099cdc904ad21c08340cc7ac0a9ff/game/area/exceptions.py#L1)
 
 * [Premier test unitaire pertinent](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_area_class.py)
 * [Deuxième test unitaire pertinent](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/test/test_load_csv_area.py)
@@ -133,21 +141,26 @@ Apport ciblé sur des fonctionnalités spécifiques
 Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
 * Quantité de travail exceptionnelle
+`Nous avons tous participés à ce projet et avons passé de nombreuses heures dessus. Nous avons été un peu trop ambitieux et n'avions pas la logique de programmation pour un jeu. Au final on s'en est bien sorti même si le produit ne ressemble pas à ce qu'un vrai jeu aurais pu être`
 * Qualité du travail remarquable
 > [Création d'un faux GUI qui joue le jeu en console](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
+`Malgré le fait que nous n'avions jamais appris à avoir la logique de programmation pour un jeu(comment fonctionne un jeu?), nous avons réussi à trouver la logique du moteur de jeu (entre autre grâce à Matthieu). Ce fut compliqué de suivre la cadence de Matthieu mais nous avons réussi au final à nous y adapter.`
 > [Moteur de jeu](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
 * Concepts avancés bien utilisés
 * Réalisation particulièrement intéressante → ajouter lien GitHub
 * Explications claires et structurées
+`Les docstring et pre et post sur mes codes + un fichier readme non standadisé.`
 * Description sous forme de User Story
 Exemples supplémentaires possibles :
 * Application communiquant via des sockets
 * Application exploitant une base de données
+`Pas de base de données à proprement dit mais la gestion de fichier CSV. L'utilisation d'une base de donnée aurait pu être meilleure mais nous n'y avons pensé que trop tard.`
 * Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
 * Programmation concurrente
 * Packaging complet d’une application (exécutable autonome)
 * Mise en place d’un système de logs adéquat
 * Workflow collaboratif Git (branches parallèles)
+`J'ai utilisé ma branche personnelle ainsi qu'une branche console pour l'ajout du jeu en console.`
 * Automatisation d’étapes DevOps (CI/CD)
 * Pipeline avec GitHub Actions
 * Script automatisant des tâches système
