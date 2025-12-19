@@ -26,10 +26,13 @@ Les avez-vous relues, complétées et corrigées ?
 Principes orienté-objet : définir, instancier et utiliser.
 → Ajouter le lien GitHub correspondant.
 
-[Définition de la class area](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
-[Instanciation des objets](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
-[Définition de la class ConsoleGui](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
-[Implémentation dans la class Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
+→[Définition de la class area](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_class.py)
+
+→[Instanciation des objets](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/area/area_scripting.py)
+
+→[Définition de la class ConsoleGui](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/console_main.py)
+
+→[Implémentation dans la class Player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/player/player_class.py)
 
 
 ### 4. Séance 2 — @property
