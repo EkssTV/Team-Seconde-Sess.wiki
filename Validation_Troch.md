@@ -369,21 +369,28 @@ Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
 * Quantité de travail exceptionnelle
 `Nous avons fait un projet conséquent. Nous avons, je pense, vu un peu trop grand dés le départ. Mais nous y sommes arrivés! Nous avons créé un véritable jeu. Un début, un avancement complet, avec un systeme de sauvegarde, d'objets et même une fin !
-Je pense que nous y avons tous passés des soirées / week-end. Difficile de quantifier le temps passé, mais nous avons commencé dés le congé de Toussaint et nous y avons tous travaillé entre une demi et une journée par semaine dessus.`
+Je pense que nous y avons tous passés des soirées / week-end. Difficile de quantifier le temps passé, mais nous avons commencé dés le congé de Toussaint et nous y avons tous travaillé entre une demi et une journée par semaine dessus.
+Pour ma part j'ai développé 2 packages complets (les tests en plus ainsi qu'un système de log). Cela représente 1308 lignes de codes.
+`
 
 * Qualité du travail remarquable
 `Le travail reprend une méthodologie assez proche de la réalité. 
-Les scripts ont été pour la plus part optimisés, et j'ai pris pas mal de plaisir a implémenter des nouveautés au fur et a mesure de l'avancement de l'apprentissage qu'on faisait lors du cours théorique.`
+Les scripts ont été pour la plus part optimisés, et j'ai pris pas mal de plaisir a implémenter des nouveautés au fur et a mesure de l'avancement de l'apprentissage qu'on faisait lors du cours théorique.
+Chaque apport a demandé une série de tests ainsi qu'une vérification générale.
+`
 
 
 * Concepts avancés bien utilisés
-
+`
+Utilisation de classes, de décorateurs et de fonctions anonymes (lambda).
+Le projet est correctement agencé et structuré en modules. Ce qui permet une bonne lisibilité et une évolutivité possible.
+`
 
 * Réalisation particulièrement intéressante
 
 
-`Le système de log est vraiment très intéressant, j'y ai passé pas mal de temps étant donné qu'on avait implémenter des exceptions, j'ai capté certaines de ces exceptions afin de les enregistrer dans un fichier a part.
-exemple d'exceptions : `
+`Mise en place d’un système de logs permettant le suivi de l’exécution du programme, la détection des erreurs et le débogage efficace de l’application. `
+
 ```python
     try:
         with open(file_path, 'r', encoding='utf-8') as file:
@@ -447,7 +454,10 @@ logger.addHandler(debug_handler)
 → [Package Npc](https://github.com/EkssTV/Team-Seconde-Sess/tree/origine/main/game/npc)
 
 * Explications claires et structurées
+`Chaque script est commenté. Deplus chaque package possède un readme.`
 * Description sous forme de User Story
+`Nous avons pensé le projet autour de nos User Story en nous basant sur les demandes du client.`
+
 Exemples supplémentaires possibles :
 * Application communiquant via des sockets
 * Application exploitant une base de données
@@ -456,6 +466,7 @@ Exemples supplémentaires possibles :
 * Programmation concurrente
 * Packaging complet d’une application (exécutable autonome)
 * **Mise en place d’un système de logs adéquat**
+
 `Mise en place d'un système de log dans les packages NPC, Questions & objets.`
 
 [Questions_package](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/question/question_logger.py)
