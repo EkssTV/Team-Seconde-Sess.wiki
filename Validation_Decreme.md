@@ -149,29 +149,64 @@ Format inspiré de *Conventional Commits* :
 
 
 ## Bonus
-Lister et expliquer, avec liens github, les éléments valorisants, par exemple:
 
 * Quantité de travail exceptionnelle
-> Cela est à vous de juger mais je trouve que ça l'est vis-à-vis du temps que j'ai passé a contribuer à ce projet
+J’ai développé un nombre important de modules et de fonctionnalités, couvrant l’ensemble du fonctionnement du jeu : 
+interface graphique, gestion du joueur, système de commandes, sauvegardes, déplacements, dialogues, combats, exceptions personnalisées, etc.
+→ Cela représente plus de 2995 lignes ajoutées, réparties sur de nombreux fichiers.
+
 * Qualité du travail remarquable
-> Cela est toujours à vous de juger mais je trouve que ça l'est
+J’ai porté une attention particulière à :
+- la lisibilité du code
+- la modularité
+- la cohérence entre les modules
+- la documentation (READMEs complets pour la plupart des composants)
+→ Le projet est structuré, maintenable et facile à comprendre pour un tiers.
+
 * Concepts avancés bien utilisés
-* Réalisation particulièrement intéressante →  [Command_handler](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
+J’ai intégré plusieurs concepts avancés de Python :
+- Expressions régulières pour valider les déplacements →
+[area_deplacement.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/4670ca5a4f6f4171e75ecfbff3f6330ae7ed82a7/game/scripts/area_deplacement.py#L47)
+
+- Fonctions lambda pour trier et filtrer les sauvegardes →
+[saved_player.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
+
+- Décorateurs personnalisés pour sécuriser l’accès à certaines propriétés du joueur →
+[player_class.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/4375efbe2ed6ea865bd431f1db790a0ef6c71398/game/player/player_class.py#L104)
+Ces fonctionnalités montrent une maîtrise avancée du langage.
+
+* Réalisation particulièrement intéressante : Command Handler
+Le module Command_handler est une pièce centrale du projet :
+→ Il interprète les commandes du joueur, les valide, les redirige vers les bons scripts, et gère les erreurs.
+→ C’est un système extensible, robuste et facile à maintenir.
+Lien :
+[command_script_magnager.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
 
 * Explications claires et structurées
-> Cela est toujours à vous de juger mais je trouve que ça l'est avec les READsME ! 
-* Description sous forme de User Story 
-> C'est fait je pense bien !
-* Application communiquant via des sockets
-* Application exploitant une base de données
-* Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones
-* Programmation concurrente
-* Packaging complet d’une application (exécutable autonome)
-* Mise en place d’un système de logs adéquat (historique fin de home
+La majorité des modules possède un README dédié, décrivant :
+- son rôle
+- son fonctionnement
+- ses méthodes
+- des exemples d’utilisation
+Cela facilite énormément la compréhension du projet par un correcteur ou un autre développeur.
+
+* Description sous forme de User Stories
+Le cahier des charges inclut des descriptions orientées utilisateur, permettant de comprendre les besoins fonctionnels du client.
+→ Cela montre une bonne compréhension de la méthodologie projet.
+
+* Script automatisant des tâches système
+Le module List_of_saved_player automatise la gestion des sauvegardes :
+- création automatique des fichiers
+- chargement dynamique
+- tri des sauvegardes
+→ Ce système évite toute manipulation manuelle et fiabilise l’expérience utilisateur.
+Lien :
+[saved_player.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
+
 * Workflow collaboratif Git (branches parallèles)
-> Chacun a sa branche pour ne pas travailler sur la branche principale et certaines branches pour des grosses fonctionnalités.
-* Automatisation d’étapes DevOps (CI/CD)
-* Pipeline avec GitHub Actions
-* Script automatisant des tâches système => [List_of_saved_player](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
-> C'est un exemple mais tout les Areas,Npcs,Objects,Questions,... Ils sont gérés automatiquement
-* ...
+J’ai travaillé sur une branche dédiée (Ekss'-branch) pour éviter de polluer la branche principale.
+→ Pull requests régulières
+→ Résolution de conflits
+→ Historique propre
+→ Utilisation du GitHub Project pour organiser les tâches
+Cela montre une bonne maîtrise du travail collaboratif.
