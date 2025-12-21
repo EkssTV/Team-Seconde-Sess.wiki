@@ -151,62 +151,62 @@ Format inspiré de *Conventional Commits* :
 ## Bonus
 
 * Quantité de travail exceptionnelle
-J’ai développé un nombre important de modules et de fonctionnalités, couvrant l’ensemble du fonctionnement du jeu : 
-interface graphique, gestion du joueur, système de commandes, sauvegardes, déplacements, dialogues, combats, exceptions personnalisées, etc.
-→ Cela représente plus de 2995 lignes ajoutées, réparties sur de nombreux fichiers.
+> J’ai développé un nombre important de modules et de fonctionnalités, couvrant l’ensemble du fonctionnement du jeu : 
+> interface graphique, gestion du joueur, système de commandes, sauvegardes, déplacements, dialogues, combats, exceptions personnalisées, etc.
+> → Cela représente plus de 2995 lignes ajoutées, réparties sur de nombreux fichiers.
 
 * Qualité du travail remarquable
-J’ai porté une attention particulière à :
-- la lisibilité du code
-- la modularité
-- la cohérence entre les modules
-- la documentation (READMEs complets pour la plupart des composants)
-→ Le projet est structuré, maintenable et facile à comprendre pour un tiers.
+> J’ai porté une attention particulière à :
+> - la lisibilité du code
+> - la modularité
+> - la cohérence entre les modules
+> - la documentation (READMEs complets pour la plupart des composants)
+> → Le projet est structuré, maintenable et facile à comprendre pour un tiers.
 
 * Concepts avancés bien utilisés
-J’ai intégré plusieurs concepts avancés de Python :
-- Expressions régulières pour valider les déplacements →
-[area_deplacement.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/4670ca5a4f6f4171e75ecfbff3f6330ae7ed82a7/game/scripts/area_deplacement.py#L47)
+> J’ai intégré plusieurs concepts avancés de Python :
+> - Expressions régulières pour valider les déplacements →
+> [area_deplacement.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/4670ca5a4f6f4171e75ecfbff3f6330ae7ed82a7/game/scripts/area_deplacement.py#L47)
 
-- Fonctions lambda pour trier et filtrer les sauvegardes →
-[saved_player.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
+> - Fonctions lambda pour trier et filtrer les sauvegardes →
+> [saved_player.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
 
-- Décorateurs personnalisés pour sécuriser l’accès à certaines propriétés du joueur →
-[player_class.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/4375efbe2ed6ea865bd431f1db790a0ef6c71398/game/player/player_class.py#L104)
-Ces fonctionnalités montrent une maîtrise avancée du langage.
+> - Décorateurs personnalisés pour sécuriser l’accès à certaines propriétés du joueur →
+> [player_class.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/4375efbe2ed6ea865bd431f1db790a0ef6c71398/game/player/player_class.py#L104)
+> Ces fonctionnalités montrent une maîtrise avancée du langage.
 
 * Réalisation particulièrement intéressante : Command Handler
-Le module Command_handler est une pièce centrale du projet :
-→ Il interprète les commandes du joueur, les valide, les redirige vers les bons scripts, et gère les erreurs.
-→ C’est un système extensible, robuste et facile à maintenir.
-Lien :
-[command_script_magnager.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
+> Le module Command_handler est une pièce centrale du projet :
+> → Il interprète les commandes du joueur, les valide, les redirige vers les bons scripts, et gère les erreurs.
+> → C’est un système extensible, robuste et facile à maintenir.
+> Lien :
+> [command_script_magnager.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/command_script_magnager.py)
 
 * Explications claires et structurées
-La majorité des modules possède un README dédié, décrivant :
-- son rôle
-- son fonctionnement
-- ses méthodes
-- des exemples d’utilisation
-Cela facilite énormément la compréhension du projet par un correcteur ou un autre développeur.
+> La majorité des modules possède un README dédié, décrivant :
+> - son rôle
+> - son fonctionnement
+> - ses méthodes
+> - des exemples d’utilisation
+> Cela facilite énormément la compréhension du projet par un correcteur ou un autre développeur.
 
 * Description sous forme de User Stories
-Le cahier des charges inclut des descriptions orientées utilisateur, permettant de comprendre les besoins fonctionnels du client.
-→ Cela montre une bonne compréhension de la méthodologie projet.
+> Le cahier des charges inclut des descriptions orientées utilisateur, permettant de comprendre les besoins fonctionnels du client.
+> → Cela montre une bonne compréhension de la méthodologie projet.
 
 * Script automatisant des tâches système
-Le module List_of_saved_player automatise la gestion des sauvegardes :
-- création automatique des fichiers
-- chargement dynamique
-- tri des sauvegardes
-→ Ce système évite toute manipulation manuelle et fiabilise l’expérience utilisateur.
-Lien :
-[saved_player.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
+> Le module List_of_saved_player automatise la gestion des sauvegardes :
+> - création automatique des fichiers
+> - chargement dynamique
+> - tri des sauvegardes
+> → Ce système évite toute manipulation manuelle et fiabilise l’expérience utilisateur.
+> Lien :
+> [saved_player.py](https://github.com/EkssTV/Team-Seconde-Sess/blob/origine/main/game/scripts/saved_player.py)
 
 * Workflow collaboratif Git (branches parallèles)
-J’ai travaillé sur une branche dédiée (Ekss'-branch) pour éviter de polluer la branche principale.
-→ Pull requests régulières
-→ Résolution de conflits
-→ Historique propre
-→ Utilisation du GitHub Project pour organiser les tâches
-Cela montre une bonne maîtrise du travail collaboratif.
+> J’ai travaillé sur une branche dédiée (Ekss'-branch) pour éviter de polluer la branche principale.
+> → Pull requests régulières
+> → Résolution de conflits
+> → Historique propre
+> → Utilisation du GitHub Project pour organiser les tâches
+> Cela montre une bonne maîtrise du travail collaboratif.
